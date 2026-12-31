@@ -4,27 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Garagem VL — Barbearia, Fisioterapia, Estúdio &amp; Lanchonete</title>
-  <meta name="description" content="Quatro serviços em Vila dos Cabanos, Barcarena/PA: Garagem Barbearia VL, Elislayny Santos Fisioterapeuta, Garagem Estúdio Automotivo VL e Garagem Lanchonete VL." />
-  <meta name="theme-color" content="#F7F5F0" id="meta-theme-color" />
+  <meta name="description" content="Quatro universos em Vila dos Cabanos, Barcarena/PA: Garagem Barbearia VL, Elislayny Santos Fisioterapeuta, Garagem Estúdio Automotivo VL e Garagem Lanchonete VL." />
+  <meta name="theme-color" content="#100E17" id="meta-theme-color" />
 
   <!-- Open Graph & Twitter Card (sem inventar domínio nem avaliações) -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:title" content="Garagem VL — Barbearia, Fisioterapia, Estúdio &amp; Lanchonete" />
-  <meta property="og:description" content="Quatro serviços reunidos em um só link em Vila dos Cabanos, Barcarena/PA. Agendamento, combo e novidades em um só lugar." />
-  <meta property="og:image" content="public/assets/logo-barbearia.png" />
+  <meta property="og:description" content="Quatro experiências únicas reunidas em um só link em Vila dos Cabanos, Barcarena/PA." />
+  <meta property="og:image" content="public/assets/worlds/barbearia-hero.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Garagem VL — Barbearia, Fisioterapia, Estúdio &amp; Lanchonete" />
   <meta name="twitter:description" content="Um só link em Vila dos Cabanos, Barcarena/PA: Barbearia, Fisioterapia, Estúdio Automotivo e Lanchonete." />
-  <meta name="twitter:image" content="public/assets/logo-barbearia.png" />
+  <meta name="twitter:image" content="public/assets/worlds/barbearia-hero.jpg" />
 
-  <!-- Favicon e ícone de aplicativo a partir das logos existentes -->
+  <!-- Favicon e ícone de aplicativo -->
   <link rel="icon" type="image/png" sizes="32x32" href="public/assets/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="public/assets/favicon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="public/assets/apple-touch-icon.png" />
 
-  <!-- Preload do asset principal acima da dobra -->
-  <link rel="preload" as="image" href="public/assets/logo-barbearia.png" fetchpriority="high" />
+  <!-- Preload do cenário hero inicial -->
+  <link rel="preload" as="image" href="public/assets/worlds/barbearia-hero.jpg" fetchpriority="high" />
 
   <!-- Dados estruturados (apenas fatos reais verificados — sem avaliações nem preços inventados) -->
   <script type="application/ld+json">
@@ -82,17 +82,19 @@
     ]
   }
   </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-active="barbearia">
   <a class="skip-link" href="#topo">Ir para o conteúdo principal</a>
-  <!-- Header fixo com 4 abas na ordem: Barbearia, Fisioterapia, Estúdio, Lanchonete -->
+
+  <!-- Barra de navegação flutuante translúcida (estilo Notosan) -->
   <header class="site-header" id="site-header">
     <div class="checker-strip" id="top-checker-strip" aria-hidden="true"></div>
     <div class="site-header__inner">
@@ -118,9 +120,8 @@
         <button class="switcher__tab" id="tab-lanchonete" type="button" role="tab" aria-selected="false" aria-controls="panel-lanchonete" data-target="lanchonete"><span>Lanchonete</span></button>
       </div>
 
-      <button class="header-switch-hint" id="header-switch-hint" type="button" aria-label="Próxima aba">
-        <span id="header-hint-label">Fisioterapia</span>
-        <span id="header-hint-arrow" aria-hidden="true">→</span>
+      <button class="header-cta" id="header-action-cta" type="button" data-scroll-anchor="#agendar-barbearia">
+        <span id="header-cta-label">Agendar</span>
       </button>
     </div>
   </header>
@@ -129,92 +130,118 @@
     <div class="carousel-track" id="carousel-track">
 
       <!-- ============================================================
-           1. GARAGEM BARBEARIA VL
+           1. MUNDO BARBEARIA — CREPÚSCULO & NAVALHA (#100E17 / #C81018 / #E89B4C)
            ============================================================ -->
       <article class="business-page business-page--barbearia" id="panel-barbearia" role="tabpanel" aria-labelledby="tab-barbearia">
-        <!-- 1.1 Hero -->
-        <section class="section hero">
-          <div class="container hero__grid">
-            <div class="hero__copy">
-              <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Vila dos Cabanos · Barcarena, PA</p>
-              <h1 class="hero__title">Seu corte.<br />Seu carro no brilho.</h1>
-              <p class="hero__subtitle">Barbearia para todos os estilos. Um só lugar em Vila dos Cabanos para sair renovado — enquanto seu carro recebe cuidado de vitrine ao lado.</p>
-              <div class="hero__actions">
-                <a class="btn btn--primary" href="https://wa.me/5591985656870?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Garagem%20Barbearia%20VL." target="_blank" rel="noopener noreferrer">
-                  <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.66 15l-1.2 4.38 4.49-1.18A10 10 0 1 0 12 2Zm5.6 14.17c-.24.67-1.4 1.29-1.93 1.36-.49.07-1.11.1-1.79-.11-.41-.13-.94-.31-1.62-.6-2.85-1.23-4.7-4.1-4.84-4.29-.14-.19-1.16-1.54-1.16-2.94 0-1.4.73-2.08.99-2.37.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.3.37-.43.5-.14.14-.29.29-.12.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.67.79 1.96.93.29.14.48.22.55.34.07.12.07.69-.17 1.36Z"/></svg>
+
+        <!-- 1.1 Hero Full-Bleed Imersivo -->
+        <section class="section story-hero">
+          <div class="story-art story-art--hero" data-parallax="0.16" aria-hidden="true">
+            <img src="public/assets/worlds/barbearia-hero.jpg" alt="" width="1344" height="756" fetchpriority="high" decoding="async" />
+          </div>
+          <div class="story-scrim story-scrim--hero-dark" aria-hidden="true"></div>
+          <div class="container story-hero__inner">
+            <div class="story-hero__copy">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>01 / Vila dos Cabanos · Barcarena, PA</p>
+              <h1 class="hero-monument">ESTILO</h1>
+              <p class="hero-lead">Barbearia para todos os estilos. Um ritual clássico de corte e barba em Vila dos Cabanos, de segunda a sábado das 09h às 21h.</p>
+              <div class="hero-actions">
+                <a class="btn btn--solid-light" href="https://wa.me/5591985656870?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Garagem%20Barbearia%20VL." target="_blank" rel="noopener noreferrer">
                   <span>Agendar no WhatsApp</span>
+                  <span aria-hidden="true">→</span>
                 </a>
-                <a class="btn btn--outline" href="https://www.instagram.com/garagembarbearia_vl" target="_blank" rel="noopener noreferrer">
-                  <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg>
-                  <span>Instagram</span>
-                </a>
+                <a class="btn btn--ghost-light" href="https://www.instagram.com/garagembarbearia_vl" target="_blank" rel="noopener noreferrer">Instagram</a>
               </div>
-              <dl class="quick-facts">
-                <div class="quick-facts__item"><dt>Horário</dt><dd>Seg a Sáb · 09h às 21h</dd></div>
-                <div class="quick-facts__item"><dt>WhatsApp</dt><dd>+55 91 98565-6870</dd></div>
-                <div class="quick-facts__item"><dt>Localização</dt><dd>Av. Cônego Jerônimo Pimentel</dd></div>
+              <dl class="hero-meta">
+                <div><dt>Funcionamento</dt><dd>Seg a Sáb · 09h às 21h</dd></div>
+                <div><dt>WhatsApp</dt><dd>+55 91 98565-6870</dd></div>
+                <div><dt>Endereço</dt><dd>Av. Cônego Jerônimo Pimentel</dd></div>
               </dl>
             </div>
-            <div class="hero__visual">
-              <div class="hero__crest-wrap">
-                <img src="public/assets/logo-barbearia.png" alt="Logo Garagem Barbearia VL" width="575" height="568" class="hero__crest" fetchpriority="high" decoding="async" />
-              </div>
-              <figure class="photo-placeholder photo-placeholder--hero">
-                <svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg>
-                <figcaption><strong>Foto real da barbearia</strong><span>Substituir por foto do espaço</span></figcaption>
-              </figure>
-            </div>
           </div>
-          <p class="swipe-hint" aria-hidden="true">Deslize para o lado para explorar →</p>
+          <a class="scroll-cue" href="#ritual-barbearia" aria-label="Explorar capítulo 2">
+            <span>Explorar</span>
+            <span class="scroll-cue__bar" aria-hidden="true"></span>
+          </a>
         </section>
 
-        <!-- 1.2 Serviços -->
-        <section class="section services" aria-labelledby="title-servicos-barbearia">
-          <div class="container">
-            <div class="section-head"><h2 id="title-servicos-barbearia">Serviços</h2><span class="status-note">Valores a confirmar</span></div>
-            <div class="services-grid services-grid--5">
-              <div class="service-item"><span class="service-item__num">01</span><h3>Corte</h3><p>Para todos os estilos, do clássico ao moderno.</p><span class="badge-confirm">a confirmar</span></div>
-              <div class="service-item"><span class="service-item__num">02</span><h3>Barba</h3><p>Modelagem, alinhamento e cuidado completo.</p><span class="badge-confirm">a confirmar</span></div>
-              <div class="service-item"><span class="service-item__num">03</span><h3>Corte + Barba</h3><p>Visual completo em um único atendimento.</p><span class="badge-confirm">a confirmar</span></div>
-              <div class="service-item"><span class="service-item__num">04</span><h3>Sobrancelha</h3><p>Design e limpeza discreta para harmonizar o visual.</p><span class="badge-confirm">a confirmar</span></div>
-              <div class="service-item"><span class="service-item__num">05</span><h3>Acabamento</h3><p>Pezinho e detalhes para manter o corte alinhado.</p><span class="badge-confirm">a confirmar</span></div>
+        <!-- 1.2 Capítulo 02 — Arte à esquerda (barbearia-cap2.jpg) · Serviços à direita -->
+        <section class="section story-chapter story-chapter--art-left" id="ritual-barbearia" aria-labelledby="title-servicos-barbearia">
+          <div class="story-art story-art--chapter-left" data-parallax="0.12" aria-hidden="true">
+            <img src="public/assets/worlds/barbearia-cap2.jpg" alt="" width="1344" height="756" loading="lazy" decoding="async" />
+          </div>
+          <div class="story-scrim story-scrim--chapter-left" aria-hidden="true"></div>
+          <div class="container story-chapter__grid">
+            <div class="story-chapter__spacer" aria-hidden="true"></div>
+            <div class="story-chapter__content">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>02 / O Ritual</p>
+              <h2 class="chapter-title" id="title-servicos-barbearia">Navalha &amp; Precisão</h2>
+              <p class="chapter-lead">Do corte clássico ao degradê moderno, cada detalhe é tratado com calma e acabamento limpo. Valores oficiais: <em>a confirmar</em>.</p>
+
+              <ul class="editorial-list">
+                <li>
+                  <span class="editorial-list__num">01</span>
+                  <div class="editorial-list__body"><strong>Corte</strong><span>Para todos os estilos, do clássico ao moderno.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+                <li>
+                  <span class="editorial-list__num">02</span>
+                  <div class="editorial-list__body"><strong>Barba</strong><span>Modelagem, alinhamento e cuidado completo.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+                <li>
+                  <span class="editorial-list__num">03</span>
+                  <div class="editorial-list__body"><strong>Corte + Barba</strong><span>Visual renovado em um único atendimento.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+                <li>
+                  <span class="editorial-list__num">04</span>
+                  <div class="editorial-list__body"><strong>Sobrancelha &amp; Acabamento</strong><span>Design discreto e pezinho sempre alinhado.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+                <li class="editorial-list__extra">
+                  <span class="editorial-list__num">+</span>
+                  <div class="editorial-list__body"><strong>Manicure / Pedicure</strong><span>Disponibilidade do serviço em confirmação.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+              </ul>
+
+              <a class="editorial-link" href="#teste-corte">— Experimentar no Teste de Corte</a>
             </div>
-            <div class="extra-service-tag"><span class="extra-service-tag__dot" aria-hidden="true"></span><span><strong>Manicure / Pedicure</strong> — serviço a confirmar</span></div>
           </div>
         </section>
 
-        <!-- 1.3 Seção Interativa: Teste de Corte (100% local) -->
-        <section class="section interactive" id="teste-corte" aria-labelledby="title-teste-corte">
+        <!-- 1.3 Capítulo 03 — Palco Interativo: Teste de Corte (100% local) -->
+        <section class="section story-stage story-stage--barbearia" id="teste-corte" aria-labelledby="title-teste-corte">
+          <div class="stage-ambient stage-ambient--crimson" aria-hidden="true"></div>
           <div class="container">
-            <div class="section-head">
+            <div class="stage-head">
               <div>
-                <p class="eyebrow eyebrow--muted">Experiência interativa · 100% no seu aparelho</p>
-                <h2 id="title-teste-corte">Teste de Corte</h2>
+                <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>03 / Experiência Interativa · 100% local</p>
+                <h2 class="chapter-title" id="title-teste-corte">Teste de Corte</h2>
               </div>
-              <span class="status-note">Prévia ilustrativa — sua foto não sai do dispositivo</span>
+              <span class="status-note">Prévia ilustrativa — sua foto não sai do aparelho</span>
             </div>
 
-            <div class="haircut-lab">
+            <div class="haircut-lab glass-panel">
               <div class="haircut-stage" id="haircut-stage">
-                <!-- Camada base (Antes): foto local do usuário ou silhueta placeholder -->
                 <div class="haircut-layer haircut-layer--before">
                   <img id="haircut-photo-before" class="haircut-photo" alt="Foto original enviada localmente" hidden />
                   <svg id="haircut-silhouette-before" class="haircut-silhouette" viewBox="0 0 360 440" aria-hidden="true">
-                    <rect width="360" height="440" fill="#ebe5d9" />
-                    <circle cx="180" cy="175" r="78" fill="#d9cfc0" />
-                    <path d="M58 440c6-92 56-148 122-148s116 56 122 148Z" fill="#cfc4b2" />
-                    <text x="180" y="392" text-anchor="middle" fill="#6d665b" font-size="13" font-family="Inter, sans-serif">Envie sua foto ou teste no modelo</text>
+                    <rect width="360" height="440" fill="#1b1824" />
+                    <circle cx="180" cy="175" r="78" fill="#322d3e" />
+                    <path d="M58 440c6-92 56-148 122-148s116 56 122 148Z" fill="#272332" />
+                    <text x="180" y="392" text-anchor="middle" fill="#a8a1b5" font-size="13" font-family="Inter, sans-serif">Envie sua foto ou teste no modelo</text>
                   </svg>
                   <span class="ba-label ba-label--left">Antes</span>
                 </div>
 
-                <!-- Camada Depois (clipada pelo slider) -->
                 <div class="haircut-layer haircut-layer--after" id="haircut-after-layer">
                   <img id="haircut-photo-after" class="haircut-photo" alt="" hidden />
                   <svg id="haircut-silhouette-after" class="haircut-silhouette" viewBox="0 0 360 440" aria-hidden="true">
-                    <rect width="360" height="440" fill="#ebe5d9" />
-                    <circle cx="180" cy="175" r="78" fill="#d9cfc0" />
-                    <path d="M58 440c6-92 56-148 122-148s116 56 122 148Z" fill="#cfc4b2" />
+                    <rect width="360" height="440" fill="#1b1824" />
+                    <circle cx="180" cy="175" r="78" fill="#322d3e" />
+                    <path d="M58 440c6-92 56-148 122-148s116 56 122 148Z" fill="#272332" />
                   </svg>
                   <div class="haircut-overlay-wrap" id="haircut-overlay-wrap">
                     <svg id="haircut-overlay-svg" viewBox="0 0 240 240" aria-hidden="true"></svg>
@@ -230,7 +257,7 @@
                 <div class="control-block">
                   <label class="control-label" for="haircut-upload">1. Sua foto (processamento local)</label>
                   <div class="upload-row">
-                    <label class="btn btn--outline btn--sm" for="haircut-upload">Escolher foto do aparelho</label>
+                    <label class="btn btn--ghost-light btn--sm" for="haircut-upload">Escolher foto do aparelho</label>
                     <input id="haircut-upload" type="file" accept="image/*" hidden />
                     <button class="btn-link" type="button" id="haircut-reset-photo">Usar modelo base</button>
                   </div>
@@ -250,179 +277,120 @@
                 </div>
 
                 <div class="control-block sliders-grid">
-                  <label class="slider-item">
-                    <span>Posição vertical</span>
-                    <input id="haircut-y" type="range" min="-80" max="80" value="0" />
-                  </label>
-                  <label class="slider-item">
-                    <span>Escala do estilo</span>
-                    <input id="haircut-scale" type="range" min="60" max="150" value="100" />
-                  </label>
-                  <label class="slider-item">
-                    <span>Opacidade</span>
-                    <input id="haircut-opacity" type="range" min="35" max="100" value="90" />
-                  </label>
+                  <label class="slider-item"><span>Posição vertical</span><input id="haircut-y" type="range" min="-80" max="80" value="0" /></label>
+                  <label class="slider-item"><span>Escala do estilo</span><input id="haircut-scale" type="range" min="60" max="150" value="100" /></label>
+                  <label class="slider-item"><span>Opacidade</span><input id="haircut-opacity" type="range" min="35" max="100" value="90" /></label>
                 </div>
 
-                <a class="btn btn--primary" id="haircut-wa-cta" href="https://wa.me/5591985656870?text=Ol%C3%A1!%20Testei%20o%20estilo%20Fade%20Cl%C3%A1ssico%20no%20site%20e%20gostaria%20de%20agendar%20na%20Garagem%20Barbearia%20VL." target="_blank" rel="noopener noreferrer">
-                  Agendar este estilo no WhatsApp
+                <a class="btn btn--accent" id="haircut-wa-cta" href="https://wa.me/5591985656870?text=Ol%C3%A1!%20Testei%20o%20estilo%20Fade%20Cl%C3%A1ssico%20no%20site%20e%20gostaria%20de%20agendar%20na%20Garagem%20Barbearia%20VL." target="_blank" rel="noopener noreferrer">
+                  Agendar este estilo no WhatsApp →
                 </a>
               </div>
             </div>
           </div>
         </section>
 
-        <!-- 1.4 Sobre / Galeria -->
-        <section class="section gallery" aria-labelledby="title-galeria-barbearia">
+        <!-- 1.4 Capítulo 04 — Jornada, Equipe & Comodidades -->
+        <section class="section story-flow" aria-labelledby="title-passos-barbearia">
           <div class="container">
-            <div class="section-head"><h2 id="title-galeria-barbearia">Sobre &amp; Galeria</h2><span class="status-note">Espaço reservado para fotos reais</span></div>
-            <p class="about-text">Atendimento acolhedor e atenção aos detalhes para todos os estilos em Vila dos Cabanos. Substitua os quadros abaixo pelas fotos oficiais do espaço, equipe e resultados reais.</p>
-            <div class="gallery-grid">
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Espaço da barbearia</strong><span>Trocar por foto real</span></figcaption></figure>
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Corte em andamento</strong><span>Trocar por foto real</span></figcaption></figure>
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Barba e acabamento</strong><span>Trocar por foto real</span></figcaption></figure>
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Detalhes da Garagem</strong><span>Trocar por foto real</span></figcaption></figure>
-            </div>
-          </div>
-        </section>
-
-        <!-- 1.4b Como funciona o atendimento -->
-        <section class="section process-section" aria-labelledby="title-passos-barbearia">
-          <div class="container">
-            <div class="section-head">
+            <div class="stage-head">
               <div>
-                <p class="eyebrow eyebrow--muted">Do agendamento ao espelho</p>
-                <h2 id="title-passos-barbearia">Como funciona o atendimento</h2>
+                <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>04 / Do Agendamento ao Espelho</p>
+                <h2 class="chapter-title" id="title-passos-barbearia">Como funciona &amp; Equipe</h2>
               </div>
-              <span class="status-note">Seg a Sáb · 09h às 21h</span>
+              <span class="status-note">Seg a Sáb · 09h às 21h · Perfis a confirmar</span>
             </div>
-            <ol class="steps-grid steps-grid--4">
-              <li class="step-card"><span class="step-card__num">01</span><h3>Escolha seu estilo</h3><p>Use o Teste de Corte acima ou traga sua referência de preferência.</p></li>
-              <li class="step-card"><span class="step-card__num">02</span><h3>Agende pelo WhatsApp</h3><p>Monte a mensagem rápida com serviço, dia e turno desejado.</p></li>
-              <li class="step-card"><span class="step-card__num">03</span><h3>Atendimento completo</h3><p>Corte e barba para todos os estilos em Vila dos Cabanos.</p></li>
-              <li class="step-card"><span class="step-card__num">04</span><h3>Acabamento e saída</h3><p>Finalização alinhada. Formas de pagamento e valores a confirmar.</p></li>
+
+            <ol class="flow-steps flow-steps--4">
+              <li><span>01</span><h3>Escolha o estilo</h3><p>Teste sua preferência acima ou traga uma referência.</p></li>
+              <li><span>02</span><h3>Chame no WhatsApp</h3><p>Confirme dia e turno direto com a barbearia.</p></li>
+              <li><span>03</span><h3>Ritual completo</h3><p>Corte e barba para todos os estilos em Vila dos Cabanos.</p></li>
+              <li><span>04</span><h3>Acabamento final</h3><p>Saia pronto. Pagamento e valores: a confirmar.</p></li>
             </ol>
-          </div>
-        </section>
 
-        <!-- 1.4c Equipe / Profissionais -->
-        <section class="section team-section" aria-labelledby="title-equipe-barbearia">
-          <div class="container">
-            <div class="section-head">
-              <h2 id="title-equipe-barbearia">Equipe</h2>
-              <span class="status-note">Nomes e fotos a confirmar</span>
-            </div>
-            <div class="team-grid">
-              <article class="team-card">
-                <div class="team-card__avatar" aria-hidden="true"><span>01</span></div>
-                <h3>Barbeiro · a confirmar</h3>
-                <p>Especialidade e agenda a confirmar com a equipe.</p>
-                <span class="badge-confirm">perfil a confirmar</span>
-              </article>
-              <article class="team-card">
-                <div class="team-card__avatar" aria-hidden="true"><span>02</span></div>
-                <h3>Barbeiro · a confirmar</h3>
-                <p>Especialidade e agenda a confirmar com a equipe.</p>
-                <span class="badge-confirm">perfil a confirmar</span>
-              </article>
-              <article class="team-card">
-                <div class="team-card__avatar" aria-hidden="true"><span>03</span></div>
-                <h3>Manicure / Pedicure</h3>
-                <p>Atendimento e disponibilidade de profissional em confirmação.</p>
-                <span class="badge-confirm">serviço a confirmar</span>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <!-- 1.5 Combo -->
-        <section class="section cross-experience" aria-labelledby="cross-barbearia-title">
-          <div class="container">
-            <div class="cross-experience__box">
-              <div class="cross-experience__copy">
-                <p class="eyebrow eyebrow--muted">Experiência Combo · Garagem VL</p>
-                <h2 id="cross-barbearia-title">Você no corte. Seu carro no brilho.</h2>
-                <p>Aproveite o mesmo endereço em Vila dos Cabanos: enquanto você cuida do cabelo e da barba, seu veículo recebe lavagem e estética no Estúdio Automotivo ao lado.</p>
-                <span class="combo-pill">Combo · condições e valor a confirmar</span>
+            <div class="editorial-split">
+              <div>
+                <h3 class="subhead">Profissionais</h3>
+                <ul class="mini-roster">
+                  <li><strong>Barbeiro 01</strong><span>Especialidade e foto · a confirmar</span></li>
+                  <li><strong>Barbeiro 02</strong><span>Especialidade e foto · a confirmar</span></li>
+                  <li><strong>Manicure / Pedicure</strong><span>Disponibilidade · serviço a confirmar</span></li>
+                </ul>
               </div>
-              <div class="cross-actions">
-                <button class="btn btn--primary" type="button" data-select-combo="barbearia">Reservar interesse no Combo</button>
-                <button class="btn btn--dark" type="button" data-goto="estudio"><span>Ver Estúdio</span><span aria-hidden="true">→</span></button>
+              <div>
+                <h3 class="subhead">Comodidades &amp; Pagamento</h3>
+                <ul class="mini-roster">
+                  <li><strong>Formas de pagamento</strong><span>Pix, cartão e dinheiro · a confirmar</span></li>
+                  <li><strong>Atendimento infantil</strong><span>Disponibilidade · a confirmar</span></li>
+                  <li><strong>Estrutura no local</strong><span>Estacionamento, Wi-Fi e café · a confirmar</span></li>
+                </ul>
               </div>
             </div>
-            <ol class="combo-steps" aria-label="Como funciona o combo">
-              <li><span>01</span><strong>Deixe o carro no Estúdio</strong><small>Av. Cônego Jerônimo Pimentel, lote 29</small></li>
-              <li><span>02</span><strong>Corte na Barbearia</strong><small>Seg a Sáb · 09h às 21h</small></li>
-              <li><span>03</span><strong>Saia com tudo pronto</strong><small>Tempo e valor combinados a confirmar</small></li>
-            </ol>
           </div>
         </section>
 
-        <!-- 1.6 Depoimentos (a confirmar) -->
-        <section class="section testimonials" aria-labelledby="title-dep-barbearia">
-          <div class="container">
-            <div class="section-head"><h2 id="title-dep-barbearia">Depoimentos</h2><span class="status-note">A confirmar — sem avaliações inventadas</span></div>
-            <div class="testimonials-grid">
-              <blockquote class="testimonial-card"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
-              <blockquote class="testimonial-card"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
-              <blockquote class="testimonial-card"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
+        <!-- 1.5 Experiência Combo (Barbearia + Estúdio) -->
+        <section class="section story-combo" aria-labelledby="cross-barbearia-title">
+          <div class="container combo-banner">
+            <div class="combo-banner__copy">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>05 / Experiência Combo · Garagem VL</p>
+              <h2 class="chapter-title" id="cross-barbearia-title">Você no corte.<br />Seu carro no brilho.</h2>
+              <p class="chapter-lead">Enquanto você cuida do cabelo e da barba na Barbearia, seu veículo recebe lavagem e estética no Estúdio Automotivo no mesmo endereço.</p>
+              <ol class="combo-inline">
+                <li><strong>01</strong> Deixe o carro no Lote 29</li>
+                <li><strong>02</strong> Corte na Barbearia</li>
+                <li><strong>03</strong> Saia com tudo pronto (condições a confirmar)</li>
+              </ol>
+            </div>
+            <div class="combo-banner__actions">
+              <button class="btn btn--solid-light" type="button" data-select-combo="barbearia">Reservar interesse no Combo →</button>
+              <button class="btn btn--ghost-light" type="button" data-goto="estudio">Explorar Estúdio →</button>
             </div>
           </div>
         </section>
 
-        <!-- 1.6b Comodidades & Pagamento -->
-        <section class="section amenities-section" aria-labelledby="title-comod-barbearia">
-          <div class="container">
-            <div class="section-head">
-              <h2 id="title-comod-barbearia">Pagamento &amp; Comodidades</h2>
-              <span class="status-note">Detalhes a confirmar</span>
-            </div>
-            <div class="amenities-row">
-              <div class="amenity-item"><strong>Formas de pagamento</strong><span>Pix, cartão e dinheiro · a confirmar</span></div>
-              <div class="amenity-item"><strong>Atendimento infantil</strong><span>Disponibilidade · a confirmar</span></div>
-              <div class="amenity-item"><strong>Estacionamento &amp; espera</strong><span>Estrutura no local · a confirmar</span></div>
-              <div class="amenity-item"><strong>Wi-Fi &amp; café</strong><span>Comodidades · a confirmar</span></div>
-            </div>
-          </div>
-        </section>
-
-        <!-- 1.6c FAQ Barbearia -->
-        <section class="section faq-section" aria-labelledby="title-faq-barbearia">
-          <div class="container">
-            <div class="section-head">
-              <h2 id="title-faq-barbearia">Dúvidas frequentes</h2>
-              <span class="status-note">Políticas finais a confirmar</span>
+        <!-- 1.6 Depoimentos (a confirmar) + FAQ -->
+        <section class="section story-faq" aria-labelledby="title-faq-barbearia">
+          <div class="container faq-split">
+            <div class="faq-split__left">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>06 / Transparência</p>
+              <h2 class="chapter-title" id="title-faq-barbearia">Dúvidas frequentes</h2>
+              <p class="chapter-lead">Políticas, depoimentos reais de clientes e galeria fotográfica oficial serão publicados após validação.</p>
+              <div class="quote-stack">
+                <blockquote class="glass-quote"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
+                <blockquote class="glass-quote"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
+              </div>
             </div>
             <div class="faq-list">
               <details class="faq-item">
                 <summary>Atende por agendamento ou ordem de chegada?</summary>
-                <p>O agendamento pode ser solicitado diretamente pelo WhatsApp (+55 91 98565-6870) dentro do horário de segunda a sábado, das 09h às 21h. Regras de encaixe ou ordem de chegada: a confirmar.</p>
+                <p>O agendamento pode ser solicitado diretamente pelo WhatsApp (+55 91 98565-6870) de segunda a sábado, das 09h às 21h. Regras de encaixe ou ordem de chegada: a confirmar.</p>
               </details>
               <details class="faq-item">
                 <summary>Quais são as formas de pagamento aceitas?</summary>
-                <p>As modalidades aceitas (Pix, cartão de débito/crédito ou dinheiro) serão confirmadas antes da publicação oficial. Por enquanto, consulte no atendimento.</p>
+                <p>Pix, cartão de débito/crédito ou dinheiro serão confirmados antes da publicação definitiva. Consulte diretamente no atendimento.</p>
               </details>
               <details class="faq-item">
-                <summary>A foto enviada no Teste de Corte fica salva em algum lugar?</summary>
-                <p>Não. A imagem é carregada apenas na memória local do seu navegador e não sai do seu aparelho nem é enviada para servidores.</p>
+                <summary>A foto enviada no Teste de Corte fica salva em algum servidor?</summary>
+                <p>Não. A imagem permanece somente na memória local do seu navegador e nunca sai do seu dispositivo.</p>
               </details>
               <details class="faq-item">
                 <summary>Vocês oferecem manicure e pedicure?</summary>
-                <p>Este serviço consta como <strong>a confirmar</strong>. Consulte diretamente pelo WhatsApp para saber a disponibilidade atual.</p>
+                <p>Este serviço consta como <strong>a confirmar</strong>. Pergunte no WhatsApp sobre a disponibilidade atual.</p>
               </details>
             </div>
           </div>
         </section>
 
-        <!-- 1.7 Fluxo de agendamento WhatsApp -->
-        <section class="section cta-band" id="agendar-barbearia" aria-labelledby="title-agendar-barbearia">
+        <!-- 1.7 Agendamento WhatsApp -->
+        <section class="section story-booking" id="agendar-barbearia" aria-labelledby="title-agendar-barbearia">
           <div class="container booking-grid">
             <div class="booking-copy">
-              <p class="eyebrow eyebrow--muted">Agendamento rápido</p>
-              <h2 id="title-agendar-barbearia">Monte sua mensagem para o WhatsApp</h2>
-              <p>Escolha serviço, dia e preferência de horário (Seg a Sáb, 09h às 21h). Valores a confirmar direto no atendimento.</p>
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>07 / Agendamento Rápido</p>
+              <h2 class="chapter-title" id="title-agendar-barbearia">Prepare sua mensagem</h2>
+              <p class="chapter-lead">Escolha serviço, dia e turno (Seg a Sáb, 09h às 21h). Valores confirmados diretamente no WhatsApp.</p>
             </div>
-            <form class="booking-form" id="form-barbearia" data-business="barbearia">
+            <form class="booking-form glass-panel" id="form-barbearia" data-business="barbearia">
               <div class="form-row">
                 <label>Serviço
                   <select name="service" id="barb-service">
@@ -454,22 +422,22 @@
               </div>
               <div class="msg-preview" id="barb-preview" aria-live="polite"></div>
               <div class="booking-actions">
-                <a class="btn btn--primary" id="barb-wa-send" href="https://wa.me/5591985656870" target="_blank" rel="noopener noreferrer">Abrir no WhatsApp →</a>
-                <button class="btn btn--outline btn--sm" type="button" data-copy-from="barb-preview">Copiar mensagem</button>
+                <a class="btn btn--accent" id="barb-wa-send" href="https://wa.me/5591985656870" target="_blank" rel="noopener noreferrer">Abrir no WhatsApp →</a>
+                <button class="btn btn--ghost-light btn--sm" type="button" data-copy-from="barb-preview">Copiar mensagem</button>
               </div>
             </form>
           </div>
         </section>
 
-        <!-- 1.8 Penúltima seção: Google Maps + Endereço + Como chegar -->
+        <!-- 1.8 Penúltima seção: Google Maps -->
         <section class="section map-section" aria-labelledby="title-map-barbearia">
           <div class="container map-grid">
             <div class="map-info">
-              <p class="eyebrow eyebrow--muted">Localização</p>
-              <h2 id="title-map-barbearia">Como chegar</h2>
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>Localização</p>
+              <h2 class="chapter-title" id="title-map-barbearia">Como chegar</h2>
               <p class="info-block__value">Av. Cônego Jerônimo Pimentel<br />Vila dos Cabanos, Barcarena/PA</p>
-              <p class="status-note">Funcionamento: segunda a sábado, das 09h às 21h · +55 91 98565-6870</p>
-              <a class="btn btn--outline" href="https://www.google.com/maps/search/?api=1&query=Av.+C%C3%B4nego+Jer%C3%B4nimo+Pimentel,+Vila+dos+Cabanos,+Barcarena,+PA" target="_blank" rel="noopener noreferrer">Abrir rota no Google Maps →</a>
+              <p class="status-note">Segunda a sábado, das 09h às 21h · +55 91 98565-6870</p>
+              <a class="btn btn--ghost-light" href="https://www.google.com/maps/search/?api=1&query=Av.+C%C3%B4nego+Jer%C3%B4nimo+Pimentel,+Vila+dos+Cabanos,+Barcarena,+PA" target="_blank" rel="noopener noreferrer">Abrir rota no Google Maps →</a>
             </div>
             <div class="map-frame">
               <iframe title="Mapa — Garagem Barbearia VL" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Av.%20C%C3%B4nego%20Jer%C3%B4nimo%20Pimentel,%20Vila%20dos%20Cabanos,%20Barcarena,%20PA&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
@@ -477,7 +445,7 @@
           </div>
         </section>
 
-        <!-- 1.9 Rodapé legal -->
+        <!-- 1.9 Última seção: Rodapé legal -->
         <footer class="page-footer">
           <div class="container page-footer__inner">
             <div class="footer-brand">
@@ -492,78 +460,143 @@
               <button class="footer-switch" type="button" data-goto="fisioterapia"><span>Fisioterapia →</span></button>
             </div>
           </div>
-          <div class="checker-strip checker-strip--subtle" aria-hidden="true"></div>
         </footer>
       </article>
 
       <!-- ============================================================
-           2. FISIOTERAPIA — ELISLAYNY SANTOS FISIOTERAPEUTA
-           (Identidade própria blush #FFECE6 / marrom-rosé #AE8774,
+           2. MUNDO FISIOTERAPIA — SANTUÁRIO DO MOVIMENTO
+           (Identidade 100% isolada: blush #FFECE6 / marrom-rosé #AE8774,
             ZERO Garagem VL, ZERO faixa quadriculada/listras)
            ============================================================ -->
       <article class="business-page business-page--fisioterapia" id="panel-fisioterapia" role="tabpanel" aria-labelledby="tab-fisioterapia">
-        <!-- 2.1 Hero -->
-        <section class="section hero">
-          <div class="container hero__grid">
-            <div class="hero__copy">
-              <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Vila dos Cabanos · Barcarena, PA</p>
-              <h1 class="hero__title hero__title--serif">Cuidado e movimento<br />no seu ritmo.</h1>
-              <p class="hero__subtitle">Consultório de fisioterapia em Vila dos Cabanos — saúde, reabilitação e bem-estar com atenção individual.</p>
-              <div class="hero__actions">
-                <button class="btn btn--primary btn--pending" type="button" aria-disabled="true" title="WhatsApp a confirmar">
-                  <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.66 15l-1.2 4.38 4.49-1.18A10 10 0 1 0 12 2Zm5.6 14.17c-.24.67-1.4 1.29-1.93 1.36-.49.07-1.11.1-1.79-.11-.41-.13-.94-.31-1.62-.6-2.85-1.23-4.7-4.1-4.84-4.29-.14-.19-1.16-1.54-1.16-2.94 0-1.4.73-2.08.99-2.37.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.3.37-.43.5-.14.14-.29.29-.12.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.67.79 1.96.93.29.14.48.22.55.34.07.12.07.69-.17 1.36Z"/></svg>
-                  <span>Agendar no WhatsApp</span>
-                </button>
-                <button class="btn btn--outline btn--pending" type="button" aria-disabled="true" title="Instagram a confirmar">
-                  <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg>
-                  <span>Instagram</span>
-                </button>
+
+        <!-- 2.1 Hero Full-Bleed Imersivo -->
+        <section class="section story-hero story-hero--fisio">
+          <div class="story-art story-art--hero" data-parallax="0.16" aria-hidden="true">
+            <img src="public/assets/worlds/fisioterapia-hero.jpg" alt="" width="1344" height="756" loading="lazy" decoding="async" />
+          </div>
+          <div class="story-scrim story-scrim--hero-blush" aria-hidden="true"></div>
+          <div class="container story-hero__inner">
+            <div class="story-hero__copy">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>01 / Vila dos Cabanos · Barcarena, PA</p>
+              <h1 class="hero-monument hero-monument--serif">MOVIMENTO</h1>
+              <p class="hero-lead">Fisioterapia individualizada focada em equilíbrio, reabilitação e bem-estar no seu ritmo.</p>
+              <div class="hero-actions">
+                <a class="btn btn--fisio-solid" href="#agendar-fisioterapia">
+                  <span>Agendar avaliação</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <button class="btn btn--fisio-ghost btn--pending" type="button" aria-disabled="true" title="Instagram a confirmar">Instagram · a confirmar</button>
               </div>
-              <p class="pending-note">WhatsApp e Instagram a confirmar</p>
-              <dl class="quick-facts">
-                <div class="quick-facts__item"><dt>Horário</dt><dd>a confirmar</dd></div>
-                <div class="quick-facts__item"><dt>WhatsApp</dt><dd>a confirmar</dd></div>
-                <div class="quick-facts__item"><dt>Sala / endereço</dt><dd>a confirmar</dd></div>
+              <dl class="hero-meta">
+                <div><dt>Horário</dt><dd>a confirmar</dd></div>
+                <div><dt>WhatsApp</dt><dd>a confirmar</dd></div>
+                <div><dt>Sala / endereço</dt><dd>a confirmar</dd></div>
               </dl>
             </div>
-            <div class="hero__visual">
-              <div class="hero__crest-wrap hero__crest-wrap--fisio">
-                <img src="public/assets/logo-fisioterapia-transparent.png" alt="Logo Elislayny Santos Fisioterapeuta" width="1056" height="417" class="hero__crest hero__crest--flat" loading="lazy" decoding="async" />
-              </div>
-              <figure class="photo-placeholder photo-placeholder--hero">
-                <svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg>
-                <figcaption><strong>Foto real do consultório</strong><span>Substituir por foto do espaço</span></figcaption>
-              </figure>
-            </div>
           </div>
-          <p class="swipe-hint" aria-hidden="true">← Barbearia · Deslize para o lado · Estúdio →</p>
+          <a class="scroll-cue" href="#equilibrio-fisio" aria-label="Explorar capítulo 2">
+            <span>Explorar</span>
+            <span class="scroll-cue__bar" aria-hidden="true"></span>
+          </a>
         </section>
 
-        <!-- 2.2 Atendimentos -->
-        <section class="section services" aria-labelledby="title-servicos-fisio">
-          <div class="container">
-            <div class="section-head"><h2 id="title-servicos-fisio">Atendimentos</h2><span class="status-note">Especialidades e valores a confirmar</span></div>
-            <div class="services-grid services-grid--4">
-              <div class="service-item"><span class="service-item__num">01</span><h3>Avaliação</h3><p>Escuta e análise inicial individualizada.</p><span class="badge-confirm">a confirmar</span></div>
-              <div class="service-item"><span class="service-item__num">02</span><h3>Fisioterapia Ortopédica</h3><p>Cuidado para dores, mobilidade e função muscular.</p><span class="badge-confirm">a confirmar</span></div>
-              <div class="service-item"><span class="service-item__num">03</span><h3>Reabilitação</h3><p>Acompanhamento focado em recuperação segura.</p><span class="badge-confirm">a confirmar</span></div>
-              <div class="service-item"><span class="service-item__num">04</span><h3>Terapia Manual</h3><p>Técnicas específicas para alívio e equilíbrio corporal.</p><span class="badge-confirm">a confirmar</span></div>
+        <!-- 2.2 Capítulo 02 — Arte botânica/fluida vetorial à esquerda · Atendimentos & Etapas à direita -->
+        <section class="section story-chapter story-chapter--art-left story-chapter--fisio" id="equilibrio-fisio" aria-labelledby="title-servicos-fisio">
+          <div class="story-art story-art--vector-left" data-parallax="0.12" aria-hidden="true">
+            <svg viewBox="0 0 900 760" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="fisioBg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#FFECE6"/>
+                  <stop offset="60%" stop-color="#F8DFD6"/>
+                  <stop offset="100%" stop-color="#FFECE6"/>
+                </linearGradient>
+                <linearGradient id="fisioHill1" x1="0" y1="0" x2="0.8" y2="1">
+                  <stop offset="0%" stop-color="#E7C2B4" stop-opacity="0.72"/>
+                  <stop offset="100%" stop-color="#FFECE6" stop-opacity="0"/>
+                </linearGradient>
+                <linearGradient id="fisioWater" x1="0.3" y1="0" x2="0.5" y2="1">
+                  <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.88"/>
+                  <stop offset="55%" stop-color="#F5D7CC" stop-opacity="0.55"/>
+                  <stop offset="100%" stop-color="#FFECE6" stop-opacity="0"/>
+                </linearGradient>
+                <radialGradient id="fisioSun" cx="34%" cy="34%" r="40%">
+                  <stop offset="0%" stop-color="#FFFDF9" stop-opacity="0.95"/>
+                  <stop offset="55%" stop-color="#FCE3D7" stop-opacity="0.4"/>
+                  <stop offset="100%" stop-color="#FFECE6" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="900" height="760" fill="url(#fisioBg)"/>
+              <circle cx="310" cy="260" r="240" fill="url(#fisioSun)"/>
+              <!-- Ondas escultóricas rosé -->
+              <path d="M-40 310 C120 220, 290 360, 480 280 C620 220, 740 310, 920 260 L920 760 L-40 760 Z" fill="url(#fisioHill1)"/>
+              <path d="M-20 450 C140 360, 300 500, 490 420 C620 365, 760 440, 920 410 L920 760 L-20 760 Z" fill="#DFB8A8" fill-opacity="0.32"/>
+              <!-- Cascata luminosa translúcida (inspiração Notosan em estética clínica blush) -->
+              <path d="M210 60 C190 240, 240 420, 175 680 L300 680 C345 430, 305 240, 315 60 Z" fill="url(#fisioWater)"/>
+              <path d="M60 170 C210 250, 340 160, 490 270 C590 340, 520 470, 360 540" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-opacity="0.72" stroke-linecap="round"/>
+              <path d="M30 220 C190 310, 360 220, 510 330 C610 400, 510 540, 310 620" fill="none" stroke="#AE8774" stroke-width="2" stroke-opacity="0.32" stroke-linecap="round"/>
+              <!-- Folhas botânicas sutis -->
+              <g fill="#9AA892" fill-opacity="0.34">
+                <ellipse cx="148" cy="142" rx="34" ry="13" transform="rotate(-28 148 142)"/>
+                <ellipse cx="204" cy="112" rx="28" ry="11" transform="rotate(18 204 112)"/>
+                <ellipse cx="116" cy="206" rx="30" ry="12" transform="rotate(-42 116 206)"/>
+                <ellipse cx="385" cy="175" rx="24" ry="9" transform="rotate(32 385 175)"/>
+              </g>
+              <g fill="#D89A8A" fill-opacity="0.38">
+                <ellipse cx="290" cy="360" rx="14" ry="7" transform="rotate(-25 290 360)"/>
+                <ellipse cx="420" cy="290" rx="12" ry="6" transform="rotate(35 420 290)"/>
+                <ellipse cx="170" cy="490" rx="15" ry="7" transform="rotate(20 170 490)"/>
+              </g>
+            </svg>
+          </div>
+          <div class="story-scrim story-scrim--chapter-blush" aria-hidden="true"></div>
+          <div class="container story-chapter__grid">
+            <div class="story-chapter__spacer" aria-hidden="true"></div>
+            <div class="story-chapter__content">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>02 / Cuidado &amp; Escuta</p>
+              <h2 class="chapter-title" id="title-servicos-fisio">Atendimentos</h2>
+              <p class="chapter-lead">Protocolos individualizados respeitando o ritmo de cada paciente. Especialidades e valores: <em>a confirmar</em>.</p>
+
+              <ul class="editorial-list">
+                <li>
+                  <span class="editorial-list__num">01</span>
+                  <div class="editorial-list__body"><strong>Avaliação Inicial</strong><span>Escuta atenta do histórico e análise funcional de movimento.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+                <li>
+                  <span class="editorial-list__num">02</span>
+                  <div class="editorial-list__body"><strong>Fisioterapia Ortopédica</strong><span>Cuidado para postura, dores articulares e função muscular.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+                <li>
+                  <span class="editorial-list__num">03</span>
+                  <div class="editorial-list__body"><strong>Reabilitação</strong><span>Retorno gradual e seguro às atividades cotidianas.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+                <li>
+                  <span class="editorial-list__num">04</span>
+                  <div class="editorial-list__body"><strong>Terapia Manual</strong><span>Técnicas específicas para alívio de tensão e mobilidade.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+              </ul>
+
+              <a class="editorial-link" href="#mapa-corporal">— Indicar região no Mapa Corporal</a>
             </div>
           </div>
         </section>
 
-        <!-- 2.3 Seção Interativa: Mapa Corporal -->
-        <section class="section interactive" id="mapa-corporal" aria-labelledby="title-mapa-corporal">
+        <!-- 2.3 Capítulo 03 — Mapa Corporal Interativo -->
+        <section class="section story-stage story-stage--fisio" id="mapa-corporal" aria-labelledby="title-mapa-corporal">
           <div class="container">
-            <div class="section-head">
+            <div class="stage-head">
               <div>
-                <p class="eyebrow eyebrow--muted">Experiência interativa</p>
-                <h2 id="title-mapa-corporal">Onde você sente desconforto?</h2>
+                <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>03 / Mapa Interativo</p>
+                <h2 class="chapter-title" id="title-mapa-corporal">Onde você sente desconforto?</h2>
               </div>
-              <span class="status-note">Procedimentos a confirmar com a profissional</span>
+              <span class="status-note">Procedimentos e conduta a confirmar com a profissional</span>
             </div>
 
-            <div class="body-map-lab">
+            <div class="body-map-lab glass-panel glass-panel--blush">
               <div class="body-figure-wrap">
                 <img
                   src="public/assets/interactive/fisio-humanoide.jpg"
@@ -574,8 +607,6 @@
                   loading="lazy"
                   decoding="async"
                 />
-
-                <!-- Pontos clicáveis alinhados ao render -->
                 <button class="hotspot hotspot--fisio is-selected" type="button" style="left:50%;top:19.5%" data-region="cervical" aria-label="Cabeça e pescoço"><span></span></button>
                 <button class="hotspot hotspot--fisio" type="button" style="left:39.5%;top:24.5%" data-region="ombros" aria-label="Ombros"><span></span></button>
                 <button class="hotspot hotspot--fisio" type="button" style="left:50%;top:37.5%" data-region="coluna" aria-label="Coluna e lombar"><span></span></button>
@@ -586,124 +617,95 @@
               </div>
 
               <div class="body-info-panel">
-                <p class="eyebrow eyebrow--muted">Região selecionada</p>
+                <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>Região selecionada</p>
                 <h3 id="body-region-title">Cabeça e pescoço (Cervical)</h3>
                 <p id="body-region-desc">Área frequentemente avaliada em casos de tensão muscular, postura e mobilidade cervical.</p>
                 <div class="procedure-box">
-                  <span class="info-block__label">Procedimentos indicados</span>
+                  <span class="control-label">Procedimentos indicados</span>
                   <ul id="body-region-list">
                     <li>Avaliação postural — <em>a confirmar</em></li>
                     <li>Terapia manual cervical — <em>a confirmar</em></li>
                     <li>Orientações de alongamento — <em>a confirmar</em></li>
                   </ul>
                 </div>
-                <p class="pending-note">Conduta clínica, horários e valores definidos apenas após avaliação · a confirmar.</p>
+                <p class="micro-note">Conduta clínica, horários e valores definidos apenas após avaliação presencial · a confirmar.</p>
               </div>
             </div>
           </div>
         </section>
 
-        <!-- 2.3b Etapas do cuidado & Para quem é indicado -->
-        <section class="section process-section" aria-labelledby="title-etapas-fisio">
+        <!-- 2.4 Capítulo 04 — Etapas, Profissional & Áreas -->
+        <section class="section story-flow" aria-labelledby="title-profissional-fisio">
           <div class="container">
-            <div class="section-head">
+            <div class="stage-head">
               <div>
-                <p class="eyebrow eyebrow--muted">Jornada de acompanhamento</p>
-                <h2 id="title-etapas-fisio">Etapas do cuidado</h2>
+                <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>04 / Acompanhamento &amp; Profissional</p>
+                <h2 class="chapter-title" id="title-profissional-fisio">Elislayny Santos</h2>
               </div>
-              <span class="status-note">Protocolo individual · detalhes a confirmar</span>
+              <span class="status-note">CREFITO, formação e horários: a confirmar</span>
             </div>
-            <ol class="steps-grid steps-grid--3">
-              <li class="step-card"><span class="step-card__num">01</span><h3>Avaliação inicial</h3><p>Escuta atenta do histórico e análise funcional de movimento e postura.</p></li>
-              <li class="step-card"><span class="step-card__num">02</span><h3>Plano individualizado</h3><p>Definição de objetivos e condutas terapêuticas de acordo com cada caso.</p></li>
-              <li class="step-card"><span class="step-card__num">03</span><h3>Acompanhamento e evolução</h3><p>Reavaliações periódicas e orientações para autonomia no dia a dia.</p></li>
+
+            <ol class="flow-steps flow-steps--3">
+              <li><span>01</span><h3>Avaliação inicial</h3><p>Escuta acolhedora e análise funcional de postura e movimento.</p></li>
+              <li><span>02</span><h3>Plano individualizado</h3><p>Objetivos e condutas terapêuticas definidos sob medida.</p></li>
+              <li><span>03</span><h3>Evolução contínua</h3><p>Acompanhamento próximo e orientações para autonomia diária.</p></li>
             </ol>
 
-            <div class="indications-wrap">
-              <h3 class="subsection-title">Áreas frequentemente procuradas</h3>
-              <div class="indications-grid">
-                <div class="indication-card"><strong>Postura e coluna</strong><span>Desconfortos cervicais, dorsais ou lombares · a confirmar</span></div>
-                <div class="indication-card"><strong>Dores articulares</strong><span>Ombros, quadril, joelhos e tornozelos · a confirmar</span></div>
-                <div class="indication-card"><strong>Recuperação de lesões</strong><span>Retorno gradual às atividades cotidianas · a confirmar</span></div>
-                <div class="indication-card"><strong>Mobilidade e prevenção</strong><span>Cuidado contínuo para movimento saudável · a confirmar</span></div>
+            <div class="editorial-split">
+              <div class="fisio-brand-card">
+                <img src="public/assets/logo-fisioterapia-transparent.png" alt="Logo Elislayny Santos Fisioterapeuta" width="1056" height="417" loading="lazy" decoding="async" />
+                <p>Atendimento fisioterapêutico individualizado em Vila dos Cabanos. Retrato profissional e fotos do consultório serão inseridos após confirmação.</p>
+                <dl class="profile-facts">
+                  <div><dt>Registro</dt><dd>CREFITO · a confirmar</dd></div>
+                  <div><dt>Formação</dt><dd>a confirmar</dd></div>
+                  <div><dt>Sessão</dt><dd>Duração · a confirmar</dd></div>
+                  <div><dt>Modalidade</dt><dd>Particular / convênios · a confirmar</dd></div>
+                </dl>
+              </div>
+              <div>
+                <h3 class="subhead">Áreas frequentemente procuradas</h3>
+                <ul class="mini-roster">
+                  <li><strong>Postura e coluna</strong><span>Cervical, dorsal e lombar · a confirmar</span></li>
+                  <li><strong>Dores articulares</strong><span>Ombros, quadril, joelhos e tornozelos · a confirmar</span></li>
+                  <li><strong>Recuperação de lesões</strong><span>Retorno gradual às atividades · a confirmar</span></li>
+                  <li><strong>Mobilidade e prevenção</strong><span>Cuidado contínuo e equilíbrio · a confirmar</span></li>
+                </ul>
               </div>
             </div>
           </div>
         </section>
 
-        <!-- 2.3c Sobre a profissional -->
-        <section class="section profile-section" aria-labelledby="title-profissional-fisio">
-          <div class="container profile-grid">
-            <figure class="photo-placeholder photo-placeholder--portrait">
-              <svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4" /><path d="M5 20a7 7 0 0 1 14 0" /></svg>
-              <figcaption><strong>Retrato profissional</strong><span>Substituir por foto oficial</span></figcaption>
-            </figure>
-            <div class="profile-copy">
-              <p class="eyebrow eyebrow--muted">Fisioterapeuta responsável</p>
-              <h2 id="title-profissional-fisio">Elislayny Santos</h2>
-              <p>Atendimento fisioterapêutico individualizado em Vila dos Cabanos, com foco em acolhimento, escuta clínica e cuidado respeitoso no ritmo de cada pessoa.</p>
-              <dl class="profile-facts">
-                <div><dt>Registro profissional</dt><dd>CREFITO · a confirmar</dd></div>
-                <div><dt>Formação e cursos</dt><dd>a confirmar</dd></div>
-                <div><dt>Duração da sessão</dt><dd>a confirmar</dd></div>
-                <div><dt>Modalidade</dt><dd>Particular / convênios · a confirmar</dd></div>
-              </dl>
+        <!-- 2.5 Navegação neutra (sem marca externa) -->
+        <section class="section story-combo story-combo--fisio" aria-labelledby="cross-fisio-title">
+          <div class="container combo-banner combo-banner--blush">
+            <div class="combo-banner__copy">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>05 / Mesmo Endereço</p>
+              <h2 class="chapter-title" id="cross-fisio-title">Um só endereço em Vila dos Cabanos.</h2>
+              <p class="chapter-lead">Caso deseje conhecer, outros serviços independentes também funcionam no mesmo local.</p>
+            </div>
+            <div class="combo-banner__actions">
+              <button class="btn btn--fisio-ghost" type="button" data-goto="barbearia">← Barbearia</button>
+              <button class="btn btn--fisio-solid" type="button" data-goto="estudio">Estúdio →</button>
             </div>
           </div>
         </section>
 
-        <!-- 2.4 Sobre / Galeria -->
-        <section class="section gallery" aria-labelledby="title-galeria-fisio">
-          <div class="container">
-            <div class="section-head"><h2 id="title-galeria-fisio">Sobre &amp; Galeria</h2><span class="status-note">Espaço reservado para fotos reais</span></div>
-            <p class="about-text">Espaço dedicado ao cuidado fisioterapêutico individualizado por Elislayny Santos em Vila dos Cabanos. Formação, registro profissional (CREFITO) e fotos do consultório serão inseridos após confirmação.</p>
-            <div class="gallery-grid">
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Consultório</strong><span>Trocar por foto real</span></figcaption></figure>
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Ambiente de atendimento</strong><span>Trocar por foto real</span></figcaption></figure>
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Equipamentos</strong><span>Trocar por foto real</span></figcaption></figure>
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Detalhes do espaço</strong><span>Trocar por foto real</span></figcaption></figure>
-            </div>
-          </div>
-        </section>
-
-        <!-- 2.5 Combo / Navegação neutra (sem Garagem) -->
-        <section class="section cross-experience cross-experience--fisio" aria-labelledby="cross-fisio-title">
-          <div class="container cross-experience__box">
-            <div class="cross-experience__copy">
-              <p class="eyebrow eyebrow--muted">Mesmo endereço</p>
-              <h2 id="cross-fisio-title">Um só endereço em Vila dos Cabanos.</h2>
-              <p>Se precisar, outros serviços também ficam disponíveis no mesmo local.</p>
-            </div>
-            <div class="cross-actions">
-              <button class="btn btn--outline" type="button" data-goto="barbearia"><span aria-hidden="true">←</span><span>Barbearia</span></button>
-              <button class="btn btn--primary" type="button" data-goto="estudio"><span>Estúdio</span><span aria-hidden="true">→</span></button>
-            </div>
-          </div>
-        </section>
-
-        <!-- 2.6 Depoimentos (a confirmar) -->
-        <section class="section testimonials" aria-labelledby="title-dep-fisio">
-          <div class="container">
-            <div class="section-head"><h2 id="title-dep-fisio">Depoimentos</h2><span class="status-note">A confirmar — sem avaliações inventadas</span></div>
-            <div class="testimonials-grid">
-              <blockquote class="testimonial-card"><p>“Espaço reservado para relato real de paciente autorizado.”</p><footer>— Paciente · a confirmar</footer></blockquote>
-              <blockquote class="testimonial-card"><p>“Espaço reservado para relato real de paciente autorizado.”</p><footer>— Paciente · a confirmar</footer></blockquote>
-              <blockquote class="testimonial-card"><p>“Espaço reservado para relato real de paciente autorizado.”</p><footer>— Paciente · a confirmar</footer></blockquote>
-            </div>
-          </div>
-        </section>
-
-        <!-- 2.6b FAQ Fisioterapia -->
-        <section class="section faq-section" aria-labelledby="title-faq-fisio">
-          <div class="container">
-            <div class="section-head">
-              <h2 id="title-faq-fisio">Dúvidas frequentes</h2>
-              <span class="status-note">Informações finais a confirmar</span>
+        <!-- 2.6 Depoimentos + FAQ Fisioterapia -->
+        <section class="section story-faq" aria-labelledby="title-faq-fisio">
+          <div class="container faq-split">
+            <div class="faq-split__left">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>06 / Orientações</p>
+              <h2 class="chapter-title" id="title-faq-fisio">Dúvidas frequentes</h2>
+              <p class="chapter-lead">Relatos autorizados de pacientes e detalhes administrativos finais serão inseridos após confirmação.</p>
+              <div class="quote-stack">
+                <blockquote class="glass-quote"><p>“Espaço reservado para relato real de paciente autorizado.”</p><footer>— Paciente · a confirmar</footer></blockquote>
+                <blockquote class="glass-quote"><p>“Espaço reservado para relato real de paciente autorizado.”</p><footer>— Paciente · a confirmar</footer></blockquote>
+              </div>
             </div>
             <div class="faq-list">
               <details class="faq-item">
                 <summary>Preciso de encaminhamento médico para agendar avaliação?</summary>
-                <p>A necessidade de exames ou encaminhamento conforme cada caso será orientada pela profissional. Detalhes específicos de atendimento: a confirmar.</p>
+                <p>A necessidade de exames ou encaminhamento conforme cada caso será orientada pela profissional. Detalhes específicos: a confirmar.</p>
               </details>
               <details class="faq-item">
                 <summary>Qual é a duração média de cada sessão?</summary>
@@ -711,25 +713,25 @@
               </details>
               <details class="faq-item">
                 <summary>Atende convênios ou apenas particular?</summary>
-                <p>Modalidades de atendimento (particular, recibo para reembolso ou convênios) e formas de pagamento: a confirmar.</p>
+                <p>Modalidades de atendimento (particular, recibo ou convênios) e formas de pagamento: a confirmar.</p>
               </details>
               <details class="faq-item">
                 <summary>Como remarcar ou confirmar horário?</summary>
-                <p>O canal oficial de WhatsApp e a política de remarcação estão em confirmação e serão exibidos aqui assim que validados.</p>
+                <p>O canal oficial de WhatsApp e a política de remarcação estão em confirmação e serão atualizados aqui assim que validados.</p>
               </details>
             </div>
           </div>
         </section>
 
-        <!-- 2.7 Fluxo de agendamento de avaliação (WhatsApp a confirmar) -->
-        <section class="section cta-band cta-band--fisio" id="agendar-fisioterapia" aria-labelledby="title-agendar-fisio">
+        <!-- 2.7 Pré-agendamento Fisioterapia -->
+        <section class="section story-booking" id="agendar-fisioterapia" aria-labelledby="title-agendar-fisio">
           <div class="container booking-grid">
             <div class="booking-copy">
-              <p class="eyebrow eyebrow--muted">Pré-agendamento</p>
-              <h2 id="title-agendar-fisio">Agende sua avaliação</h2>
-              <p>Prepare a mensagem de solicitação abaixo. Número oficial de WhatsApp, horários e valores: a confirmar.</p>
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>07 / Pré-agendamento</p>
+              <h2 class="chapter-title" id="title-agendar-fisio">Agende sua avaliação</h2>
+              <p class="chapter-lead">A região escolhida no mapa corporal entra automaticamente. WhatsApp oficial, horários e valores: a confirmar.</p>
             </div>
-            <form class="booking-form" id="form-fisioterapia" data-business="fisioterapia">
+            <form class="booking-form glass-panel glass-panel--blush" id="form-fisioterapia" data-business="fisioterapia">
               <div class="form-row">
                 <label>Tipo de atendimento
                   <select name="service" id="fisio-service">
@@ -757,8 +759,8 @@
               </div>
               <div class="msg-preview" id="fisio-preview" aria-live="polite"></div>
               <div class="booking-actions">
-                <button class="btn btn--primary btn--pending" type="button" aria-disabled="true">WhatsApp a confirmar</button>
-                <button class="btn btn--outline btn--sm" type="button" data-copy-from="fisio-preview">Copiar mensagem</button>
+                <button class="btn btn--fisio-solid btn--pending" type="button" aria-disabled="true">WhatsApp a confirmar</button>
+                <button class="btn btn--fisio-ghost btn--sm" type="button" data-copy-from="fisio-preview">Copiar mensagem</button>
               </div>
             </form>
           </div>
@@ -768,11 +770,11 @@
         <section class="section map-section" aria-labelledby="title-map-fisio">
           <div class="container map-grid">
             <div class="map-info">
-              <p class="eyebrow eyebrow--muted">Localização</p>
-              <h2 id="title-map-fisio">Como chegar</h2>
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>Localização</p>
+              <h2 class="chapter-title" id="title-map-fisio">Como chegar</h2>
               <p class="info-block__value">Vila dos Cabanos, Barcarena/PA<br />Sala / endereço exato: a confirmar</p>
               <p class="status-note">Mapa geral do bairro enquanto o endereço exato da sala é confirmado.</p>
-              <a class="btn btn--outline" href="https://www.google.com/maps/search/?api=1&query=Vila+dos+Cabanos,+Barcarena,+PA" target="_blank" rel="noopener noreferrer">Abrir mapa do bairro →</a>
+              <a class="btn btn--fisio-ghost" href="https://www.google.com/maps/search/?api=1&query=Vila+dos+Cabanos,+Barcarena,+PA" target="_blank" rel="noopener noreferrer">Abrir mapa do bairro →</a>
             </div>
             <div class="map-frame">
               <iframe title="Mapa — Vila dos Cabanos (Fisioterapia)" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Vila%20dos%20Cabanos,%20Barcarena,%20PA&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
@@ -780,7 +782,7 @@
           </div>
         </section>
 
-        <!-- 2.9 Rodapé legal próprio (SEM filete quadriculado e SEM Garagem VL) -->
+        <!-- 2.9 Última seção: Rodapé legal próprio (SEM filete quadriculado e SEM marca externa) -->
         <footer class="page-footer page-footer--fisio">
           <div class="container page-footer__inner">
             <div class="footer-brand">
@@ -799,70 +801,133 @@
       </article>
 
       <!-- ============================================================
-           3. GARAGEM ESTÚDIO AUTOMOTIVO VL
+           3. MUNDO ESTÚDIO AUTOMOTIVO — TÚNEL DE ESPELHO (#0B0D13 / #F2BE1A / #6EC8EC)
            ============================================================ -->
       <article class="business-page business-page--estudio" id="panel-estudio" role="tabpanel" aria-labelledby="tab-estudio">
-        <!-- 3.1 Hero -->
-        <section class="section hero">
-          <div class="container hero__grid">
-            <div class="hero__copy">
-              <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Vila dos Cabanos · Lote 29</p>
-              <h1 class="hero__title">Seu carro no brilho.<br />Enquanto você corta.</h1>
-              <p class="hero__subtitle">Lava-jato e estética automotiva no mesmo endereço da Garagem Barbearia — em frente à Interfit, em Vila dos Cabanos.</p>
-              <div class="hero__actions">
-                <a class="btn btn--primary" href="https://wa.me/5591984179361?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20no%20Garagem%20Est%C3%BAdio%20Automotivo%20VL." target="_blank" rel="noopener noreferrer">
-                  <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.66 15l-1.2 4.38 4.49-1.18A10 10 0 1 0 12 2Zm5.6 14.17c-.24.67-1.4 1.29-1.93 1.36-.49.07-1.11.1-1.79-.11-.41-.13-.94-.31-1.62-.6-2.85-1.23-4.7-4.1-4.84-4.29-.14-.19-1.16-1.54-1.16-2.94 0-1.4.73-2.08.99-2.37.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.3.37-.43.5-.14.14-.29.29-.12.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.67.79 1.96.93.29.14.48.22.55.34.07.12.07.69-.17 1.36Z"/></svg>
-                  <span>Agendar no WhatsApp</span>
+
+        <!-- 3.1 Hero Full-Bleed Imersivo -->
+        <section class="section story-hero">
+          <div class="story-art story-art--hero" data-parallax="0.16" aria-hidden="true">
+            <img src="public/assets/worlds/estudio-hero.jpg" alt="" width="1344" height="756" loading="lazy" decoding="async" />
+          </div>
+          <div class="story-scrim story-scrim--hero-obsidian" aria-hidden="true"></div>
+          <div class="container story-hero__inner">
+            <div class="story-hero__copy">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>01 / Lote 29 · Em frente à Interfit</p>
+              <h1 class="hero-monument">BRILHO</h1>
+              <p class="hero-lead">Estética automotiva e lavagem detalhada em Vila dos Cabanos. Seu carro renovado enquanto você cuida do visual.</p>
+              <div class="hero-actions">
+                <a class="btn btn--gold" href="#monte-pacote-carro">
+                  <span>Montar pacote</span>
+                  <span aria-hidden="true">→</span>
                 </a>
-                <a class="btn btn--outline" href="https://www.instagram.com/garagem_estudioautomotivovl" target="_blank" rel="noopener noreferrer">
-                  <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg>
-                  <span>Instagram</span>
-                </a>
+                <a class="btn btn--ghost-light" href="https://wa.me/5591984179361?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20no%20Garagem%20Est%C3%BAdio%20Automotivo%20VL." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a class="btn btn--ghost-light" href="https://www.instagram.com/garagem_estudioautomotivovl" target="_blank" rel="noopener noreferrer">Instagram</a>
               </div>
-              <dl class="quick-facts">
-                <div class="quick-facts__item"><dt>Horário</dt><dd>a confirmar</dd></div>
-                <div class="quick-facts__item"><dt>WhatsApp</dt><dd>+55 91 98417-9361</dd></div>
-                <div class="quick-facts__item"><dt>Referência</dt><dd>Lote 29 · em frente à Interfit</dd></div>
+              <dl class="hero-meta">
+                <div><dt>Horário</dt><dd>a confirmar</dd></div>
+                <div><dt>WhatsApp</dt><dd>+55 91 98417-9361</dd></div>
+                <div><dt>Referência</dt><dd>Lote 29 · em frente à Interfit</dd></div>
               </dl>
             </div>
-            <div class="hero__visual">
-              <div class="hero__crest-wrap">
-                <img src="public/assets/logo-estudio.png" alt="Logo Garagem Estúdio Automotivo VL" width="576" height="568" class="hero__crest" loading="lazy" decoding="async" />
-              </div>
-              <figure class="photo-placeholder photo-placeholder--hero">
-                <svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg>
-                <figcaption><strong>Foto real do estúdio</strong><span>Substituir por foto do espaço</span></figcaption>
-              </figure>
-            </div>
           </div>
-          <p class="swipe-hint" aria-hidden="true">← Fisioterapia · Deslize para o lado · Lanchonete →</p>
+          <a class="scroll-cue" href="#cascata-estudio" aria-label="Explorar capítulo 2">
+            <span>Explorar</span>
+            <span class="scroll-cue__bar" aria-hidden="true"></span>
+          </a>
         </section>
 
-        <!-- 3.2 Serviços -->
-        <section class="section services" aria-labelledby="title-servicos-estudio">
-          <div class="container">
-            <div class="section-head"><h2 id="title-servicos-estudio">Serviços</h2><span class="status-note">Valores a confirmar</span></div>
-            <div class="services-grid services-grid--4">
-              <div class="service-item"><span class="service-item__num">01</span><h3>Lavagem Simples</h3><p>Limpeza externa essencial para o dia a dia.</p><span class="badge-confirm">a confirmar</span></div>
-              <div class="service-item"><span class="service-item__num">02</span><h3>Lavagem Detalhada</h3><p>Cuidado minucioso em cantos, rodas, vidros e acabamento.</p><span class="badge-confirm">a confirmar</span></div>
-              <div class="service-item"><span class="service-item__num">03</span><h3>Estética Automotiva</h3><p>Enceramento e revitalização para realçar o brilho.</p><span class="badge-confirm">a confirmar</span></div>
-              <div class="service-item"><span class="service-item__num">04</span><h3>Higienização Interna</h3><p>Limpeza completa de cabine, bancos e superfícies internas.</p><span class="badge-confirm">a confirmar</span></div>
+        <!-- 3.2 Capítulo 02 — Cascata luminosa LED/Espuma vetorial à esquerda · Serviços à direita -->
+        <section class="section story-chapter story-chapter--art-left" id="cascata-estudio" aria-labelledby="title-servicos-estudio">
+          <div class="story-art story-art--vector-left" data-parallax="0.12" aria-hidden="true">
+            <svg viewBox="0 0 900 760" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="estBg" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#0D1420"/>
+                  <stop offset="62%" stop-color="#0B0D13"/>
+                  <stop offset="100%" stop-color="#0B0D13"/>
+                </linearGradient>
+                <linearGradient id="estFalls" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#9BE3FF" stop-opacity="0.88"/>
+                  <stop offset="48%" stop-color="#4AA7D8" stop-opacity="0.58"/>
+                  <stop offset="100%" stop-color="#0B0D13" stop-opacity="0"/>
+                </linearGradient>
+                <linearGradient id="estGold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#F2BE1A" stop-opacity="0.85"/>
+                  <stop offset="100%" stop-color="#F2BE1A" stop-opacity="0"/>
+                </linearGradient>
+                <radialGradient id="estMist" cx="30%" cy="76%" r="36%">
+                  <stop offset="0%" stop-color="#76D2FA" stop-opacity="0.45"/>
+                  <stop offset="60%" stop-color="#1A2C44" stop-opacity="0.22"/>
+                  <stop offset="100%" stop-color="#0B0D13" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="900" height="760" fill="url(#estBg)"/>
+              <!-- Arcos arquitetônicos LED dourado e gelo -->
+              <path d="M-20 120 L250 120 Q360 120 360 230 L360 680" fill="none" stroke="url(#estGold)" stroke-width="10" stroke-linecap="round"/>
+              <path d="M-20 65 L320 65 Q440 65 440 190 L440 640" fill="none" stroke="#6EC8EC" stroke-opacity="0.45" stroke-width="6" stroke-linecap="round"/>
+              <!-- Cascata estilizada de espuma/água -->
+              <rect x="120" y="0" width="155" height="630" rx="20" fill="url(#estFalls)"/>
+              <rect x="155" y="0" width="44" height="600" fill="#E6F8FF" fill-opacity="0.42"/>
+              <rect x="225" y="20" width="22" height="540" fill="#FFFFFF" fill-opacity="0.28"/>
+              <ellipse cx="220" cy="590" rx="260" ry="120" fill="url(#estMist)"/>
+              <!-- Reflexos horizontais de pista molhada -->
+              <line x1="40" y1="635" x2="430" y2="635" stroke="#F2BE1A" stroke-opacity="0.45" stroke-width="2"/>
+              <line x1="90" y1="665" x2="360" y2="665" stroke="#6EC8EC" stroke-opacity="0.38" stroke-width="2"/>
+              <circle cx="140" cy="520" r="6" fill="#E6F8FF" fill-opacity="0.65"/>
+              <circle cx="290" cy="480" r="4" fill="#F2BE1A" fill-opacity="0.75"/>
+              <circle cx="255" cy="545" r="5" fill="#9BE3FF" fill-opacity="0.6"/>
+            </svg>
+          </div>
+          <div class="story-scrim story-scrim--chapter-obsidian" aria-hidden="true"></div>
+          <div class="container story-chapter__grid">
+            <div class="story-chapter__spacer" aria-hidden="true"></div>
+            <div class="story-chapter__content">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>02 / Cuidado Automotivo</p>
+              <h2 class="chapter-title" id="title-servicos-estudio">Espuma, Detalhe &amp; Proteção</h2>
+              <p class="chapter-lead">Da manutenção semanal à estética completa em frente à Interfit. Valores por porte do veículo: <em>a confirmar</em>.</p>
+
+              <ul class="editorial-list">
+                <li>
+                  <span class="editorial-list__num">01</span>
+                  <div class="editorial-list__body"><strong>Lavagem Simples</strong><span>Limpeza externa essencial para o dia a dia.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+                <li>
+                  <span class="editorial-list__num">02</span>
+                  <div class="editorial-list__body"><strong>Lavagem Detalhada</strong><span>Atenção minuciosa em cantos, rodas, vidros e acabamento.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+                <li>
+                  <span class="editorial-list__num">03</span>
+                  <div class="editorial-list__body"><strong>Estética Automotiva</strong><span>Enceramento e revitalização para realçar o brilho.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+                <li>
+                  <span class="editorial-list__num">04</span>
+                  <div class="editorial-list__body"><strong>Higienização Interna</strong><span>Limpeza completa de cabine, bancos e superfícies.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+              </ul>
+
+              <a class="editorial-link" href="#monte-pacote-carro">— Clicar no carro e montar pacote</a>
             </div>
           </div>
         </section>
 
-        <!-- 3.3 Seção Interativa: Carro clicável + Montador de pacote + Antes/Depois -->
-        <section class="section interactive" id="monte-pacote-carro" aria-labelledby="title-car-lab">
+        <!-- 3.3 Capítulo 03 — Palco Interativo: Carro 3/4 + Porte + Antes/Depois -->
+        <section class="section story-stage story-stage--estudio" id="monte-pacote-carro" aria-labelledby="title-car-lab">
+          <div class="stage-ambient stage-ambient--gold" aria-hidden="true"></div>
           <div class="container">
-            <div class="section-head">
+            <div class="stage-head">
               <div>
-                <p class="eyebrow eyebrow--muted">Experiência interativa</p>
-                <h2 id="title-car-lab">Clique no carro e monte seu pacote</h2>
+                <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>03 / Personalização Interativa</p>
+                <h2 class="chapter-title" id="title-car-lab">Clique no carro e monte seu pacote</h2>
               </div>
-              <span class="status-note">Valores a confirmar no WhatsApp</span>
+              <span class="status-note">Porte e valores a confirmar no WhatsApp</span>
             </div>
 
-            <div class="car-lab">
+            <div class="car-lab glass-panel">
               <div class="car-stage-col">
                 <div class="car-stage">
                   <img
@@ -874,7 +939,6 @@
                     loading="lazy"
                     decoding="async"
                   />
-
                   <button class="hotspot hotspot--car is-selected" type="button" style="left:32%;top:45%" data-part="pintura" aria-label="Pintura e capô"><span></span></button>
                   <button class="hotspot hotspot--car" type="button" style="left:47%;top:35.5%" data-part="vidros" aria-label="Vidros"><span></span></button>
                   <button class="hotspot hotspot--car" type="button" style="left:37%;top:53%" data-part="farois" aria-label="Faróis"><span></span></button>
@@ -883,26 +947,25 @@
                   <button class="hotspot hotspot--car" type="button" style="left:82%;top:47%" data-part="traseira" aria-label="Porta-malas e traseira"><span></span></button>
                 </div>
 
-                <!-- Slider Antes/Depois com o render real -->
                 <div class="car-ba">
                   <div class="car-ba__stage car-ba__stage--photo">
                     <div class="car-ba__layer car-ba__layer--photo-dirty">
                       <img src="public/assets/interactive/estudio-carro.jpg" alt="" aria-hidden="true" width="1344" height="756" />
-                      <span class="ba-label ba-label--left">Antes · opaco / poeira</span>
+                      <span class="ba-label ba-label--left">Antes · poeira</span>
                     </div>
                     <div class="car-ba__layer car-ba__layer--photo-clean" id="car-clean-layer">
                       <img src="public/assets/interactive/estudio-carro.jpg" alt="" aria-hidden="true" width="1344" height="756" />
-                      <span class="ba-label ba-label--right">Depois · brilho espelhado</span>
+                      <span class="ba-label ba-label--right">Depois · brilho</span>
                     </div>
                     <div class="ba-divider" id="car-divider" aria-hidden="true"></div>
                     <input class="ba-range" id="car-compare" type="range" min="0" max="100" value="55" aria-label="Comparar acabamento antes e depois" />
                   </div>
-                  <p class="micro-note">Comparação visual ilustrativa sobre o render do veículo — resultados reais dependem da avaliação e do pacote.</p>
+                  <p class="micro-note">Comparação visual ilustrativa — resultados reais dependem da avaliação e do pacote.</p>
                 </div>
               </div>
 
               <div class="car-package-panel">
-                <p class="eyebrow eyebrow--muted">Seu pacote personalizado</p>
+                <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>Seu pacote</p>
                 <h3>Itens selecionados</h3>
                 <div class="control-block">
                   <span class="control-label">Porte do veículo (a confirmar)</span>
@@ -917,10 +980,10 @@
                 <ul class="package-list" id="car-package-list"></ul>
                 <div class="package-summary">
                   <span>Total de itens: <strong id="car-package-count">1</strong></span>
-                  <span class="badge-confirm">Valor: a confirmar</span>
+                  <span class="pill-confirm">Valor: a confirmar</span>
                 </div>
-                <div class="hero__actions">
-                  <a class="btn btn--primary" id="car-wa-cta" href="https://wa.me/5591984179361" target="_blank" rel="noopener noreferrer">Enviar pacote no WhatsApp →</a>
+                <div class="hero-actions">
+                  <a class="btn btn--gold" id="car-wa-cta" href="https://wa.me/5591984179361" target="_blank" rel="noopener noreferrer">Enviar pacote no WhatsApp →</a>
                   <button class="btn-link" type="button" id="car-clear-btn">Limpar seleção</button>
                 </div>
               </div>
@@ -928,109 +991,83 @@
           </div>
         </section>
 
-        <!-- 3.3b Nosso processo & Comparativo de pacotes -->
-        <section class="section process-section" aria-labelledby="title-processo-estudio">
+        <!-- 3.4 Capítulo 04 — Processo & Comparativo de Pacotes -->
+        <section class="section story-flow" aria-labelledby="title-processo-estudio">
           <div class="container">
-            <div class="section-head">
+            <div class="stage-head">
               <div>
-                <p class="eyebrow eyebrow--muted">Padrão de cuidado automotivo</p>
-                <h2 id="title-processo-estudio">Nosso processo</h2>
+                <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>04 / Padrão de Execução</p>
+                <h2 class="chapter-title" id="title-processo-estudio">Nosso processo &amp; Comparativo</h2>
               </div>
-              <span class="status-note">Etapas e produtos a confirmar</span>
+              <span class="status-note">Etapas, produtos e tempos: a confirmar</span>
             </div>
-            <ol class="steps-grid steps-grid--4">
-              <li class="step-card"><span class="step-card__num">01</span><h3>Inspeção visual</h3><p>Análise inicial das áreas que exigem atenção especial.</p></li>
-              <li class="step-card"><span class="step-card__num">02</span><h3>Pré-lavagem e limpeza</h3><p>Remoção segura de sujeira superficial antes do detalhamento.</p></li>
-              <li class="step-card"><span class="step-card__num">03</span><h3>Detalhamento</h3><p>Cuidado em rodas, vidros, cantos, interior e brilho conforme o pacote.</p></li>
-              <li class="step-card"><span class="step-card__num">04</span><h3>Revisão na entrega</h3><p>Conferência final de acabamento junto com o cliente.</p></li>
+
+            <ol class="flow-steps flow-steps--4">
+              <li><span>01</span><h3>Inspeção visual</h3><p>Análise inicial das áreas que exigem atenção.</p></li>
+              <li><span>02</span><h3>Pré-lavagem</h3><p>Remoção segura de sujeira superficial antes do toque.</p></li>
+              <li><span>03</span><h3>Detalhamento</h3><p>Rodas, vidros, cantos, cabine e brilho conforme pacote.</p></li>
+              <li><span>04</span><h3>Revisão na entrega</h3><p>Conferência final de acabamento junto com você.</p></li>
             </ol>
 
-            <div class="comparison-wrap">
-              <h3 class="subsection-title">Comparativo de pacotes</h3>
-              <div class="comparison-table-scroll">
-                <table class="comparison-table">
-                  <caption class="sr-only">Comparativo ilustrativo entre pacotes do estúdio automotivo com valores a confirmar</caption>
-                  <thead>
-                    <tr>
-                      <th scope="col">Item</th>
-                      <th scope="col">Lavagem Simples</th>
-                      <th scope="col">Lavagem Detalhada</th>
-                      <th scope="col">Estética Completa</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr><th scope="row">Limpeza externa</th><td>Incluído (a confirmar)</td><td>Incluído (a confirmar)</td><td>Incluído (a confirmar)</td></tr>
-                    <tr><th scope="row">Rodas, caixas e cantos</th><td>Básico (a confirmar)</td><td>Detalhado (a confirmar)</td><td>Detalhado (a confirmar)</td></tr>
-                    <tr><th scope="row">Enceramento / proteção</th><td>Opcional (a confirmar)</td><td>Opcional (a confirmar)</td><td>Incluído (a confirmar)</td></tr>
-                    <tr><th scope="row">Higienização interna</th><td>Opcional (a confirmar)</td><td>Parcial (a confirmar)</td><td>Completa (a confirmar)</td></tr>
-                    <tr><th scope="row">Tempo estimado e valor</th><td><span class="badge-confirm">a confirmar</span></td><td><span class="badge-confirm">a confirmar</span></td><td><span class="badge-confirm">a confirmar</span></td></tr>
-                  </tbody>
-                </table>
+            <div class="comparison-table-scroll">
+              <table class="comparison-table">
+                <caption class="sr-only">Comparativo ilustrativo entre pacotes do estúdio automotivo com valores a confirmar</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Item</th>
+                    <th scope="col">Lavagem Simples</th>
+                    <th scope="col">Lavagem Detalhada</th>
+                    <th scope="col">Estética Completa</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">Limpeza externa</th><td>Incluído (a confirmar)</td><td>Incluído (a confirmar)</td><td>Incluído (a confirmar)</td></tr>
+                  <tr><th scope="row">Rodas, caixas e cantos</th><td>Básico (a confirmar)</td><td>Detalhado (a confirmar)</td><td>Detalhado (a confirmar)</td></tr>
+                  <tr><th scope="row">Enceramento / proteção</th><td>Opcional (a confirmar)</td><td>Opcional (a confirmar)</td><td>Incluído (a confirmar)</td></tr>
+                  <tr><th scope="row">Higienização interna</th><td>Opcional (a confirmar)</td><td>Parcial (a confirmar)</td><td>Completa (a confirmar)</td></tr>
+                  <tr><th scope="row">Tempo estimado e valor</th><td><span class="pill-confirm">a confirmar</span></td><td><span class="pill-confirm">a confirmar</span></td><td><span class="pill-confirm">a confirmar</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3.5 Experiência Combo (Estúdio + Barbearia) -->
+        <section class="section story-combo" aria-labelledby="cross-estudio-title">
+          <div class="container combo-banner">
+            <div class="combo-banner__copy">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>05 / Experiência Combo · Garagem VL</p>
+              <h2 class="chapter-title" id="cross-estudio-title">Você no corte.<br />Seu carro no brilho.</h2>
+              <p class="chapter-lead">Deixe o carro sob cuidado do estúdio enquanto corta o cabelo e faz a barba na Garagem Barbearia VL — tudo no mesmo endereço.</p>
+              <ol class="combo-inline">
+                <li><strong>01</strong> Deixe o carro no Lote 29</li>
+                <li><strong>02</strong> Corte na Barbearia</li>
+                <li><strong>03</strong> Retire pronto (valor a confirmar)</li>
+              </ol>
+            </div>
+            <div class="combo-banner__actions">
+              <button class="btn btn--gold" type="button" data-select-combo="estudio">Incluir Combo no orçamento →</button>
+              <button class="btn btn--ghost-light" type="button" data-goto="barbearia">← Ver Barbearia</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3.6 Depoimentos + FAQ Estúdio -->
+        <section class="section story-faq" aria-labelledby="title-faq-estudio">
+          <div class="container faq-split">
+            <div class="faq-split__left">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>06 / Dúvidas</p>
+              <h2 class="chapter-title" id="title-faq-estudio">Dúvidas frequentes</h2>
+              <p class="chapter-lead">Fotos reais de resultados antes/depois e depoimentos oficiais serão adicionados após confirmação.</p>
+              <div class="quote-stack">
+                <blockquote class="glass-quote"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
+                <blockquote class="glass-quote"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
               </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- 3.4 Sobre / Galeria -->
-        <section class="section gallery" aria-labelledby="title-galeria-estudio">
-          <div class="container">
-            <div class="section-head"><h2 id="title-galeria-estudio">Sobre &amp; Galeria</h2><span class="status-note">Espaço reservado para fotos reais</span></div>
-            <p class="about-text">Cuidado automotivo no mesmo endereço em frente à Interfit, em Vila dos Cabanos. Espaços abaixo reservados para fotos reais da lavagem, detalhamento e resultados.</p>
-            <div class="gallery-grid">
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Área de lavagem</strong><span>Trocar por foto real</span></figcaption></figure>
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Detalhamento e brilho</strong><span>Trocar por foto real</span></figcaption></figure>
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Higienização interna</strong><span>Trocar por foto real</span></figcaption></figure>
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Antes e depois real</strong><span>Trocar por foto real</span></figcaption></figure>
-            </div>
-          </div>
-        </section>
-
-        <!-- 3.5 Combo -->
-        <section class="section cross-experience" aria-labelledby="cross-estudio-title">
-          <div class="container">
-            <div class="cross-experience__box">
-              <div class="cross-experience__copy">
-                <p class="eyebrow eyebrow--muted">Experiência Combo · Garagem VL</p>
-                <h2 id="cross-estudio-title">Você no corte. Seu carro no brilho.</h2>
-                <p>Deixe o carro sob cuidado do estúdio enquanto corta o cabelo e faz a barba na Garagem Barbearia VL — tudo no mesmo endereço.</p>
-                <span class="combo-pill">Combo · condições e valor a confirmar</span>
-              </div>
-              <div class="cross-actions">
-                <button class="btn btn--primary" type="button" data-select-combo="estudio">Incluir Combo no orçamento</button>
-                <button class="btn btn--crimson" type="button" data-goto="barbearia"><span aria-hidden="true">←</span><span>Ver Barbearia</span></button>
-              </div>
-            </div>
-            <ol class="combo-steps" aria-label="Como funciona o combo">
-              <li><span>01</span><strong>Deixe o carro no Estúdio</strong><small>Lote 29 · em frente à Interfit</small></li>
-              <li><span>02</span><strong>Corte na Barbearia</strong><small>Enquanto o carro é cuidado</small></li>
-              <li><span>03</span><strong>Retire pronto</strong><small>Horário e valor do combo a confirmar</small></li>
-            </ol>
-          </div>
-        </section>
-
-        <!-- 3.6 Depoimentos -->
-        <section class="section testimonials" aria-labelledby="title-dep-estudio">
-          <div class="container">
-            <div class="section-head"><h2 id="title-dep-estudio">Depoimentos</h2><span class="status-note">A confirmar — sem avaliações inventadas</span></div>
-            <div class="testimonials-grid">
-              <blockquote class="testimonial-card"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
-              <blockquote class="testimonial-card"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
-              <blockquote class="testimonial-card"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
-            </div>
-          </div>
-        </section>
-
-        <!-- 3.6b FAQ Estúdio -->
-        <section class="section faq-section" aria-labelledby="title-faq-estudio">
-          <div class="container">
-            <div class="section-head">
-              <h2 id="title-faq-estudio">Dúvidas frequentes</h2>
-              <span class="status-note">Detalhes finais a confirmar</span>
             </div>
             <div class="faq-list">
               <details class="faq-item">
                 <summary>Qual o tempo médio de cada serviço?</summary>
-                <p>O tempo varia conforme o porte do veículo e o pacote escolhido. Estimativa oficial de duração: a confirmar no WhatsApp (+55 91 98417-9361).</p>
+                <p>O tempo varia conforme o porte do veículo e o pacote escolhido. Estimativa oficial: a confirmar no WhatsApp (+55 91 98417-9361).</p>
               </details>
               <details class="faq-item">
                 <summary>Precisa agendar com antecedência?</summary>
@@ -1038,25 +1075,25 @@
               </details>
               <details class="faq-item">
                 <summary>Vocês atendem motos, SUVs e picapes?</summary>
-                <p>Você já pode indicar a categoria do veículo no montador acima. Disponibilidade e tabela por porte: a confirmar.</p>
+                <p>Você já pode selecionar a categoria do veículo no montador acima. Tabela por porte: a confirmar.</p>
               </details>
               <details class="faq-item">
                 <summary>Como funciona o combo com a barbearia?</summary>
-                <p>Você deixa o veículo no lote 29 (em frente à Interfit) enquanto corta o cabelo na Garagem Barbearia VL. Condições, tempo combinado e valor: a confirmar.</p>
+                <p>Você deixa o veículo no lote 29 (em frente à Interfit) enquanto corta o cabelo na Garagem Barbearia VL. Condições e valor: a confirmar.</p>
               </details>
             </div>
           </div>
         </section>
 
-        <!-- 3.7 Fluxo de agendamento WhatsApp -->
-        <section class="section cta-band" id="agendar-estudio" aria-labelledby="title-agendar-estudio">
+        <!-- 3.7 Orçamento WhatsApp -->
+        <section class="section story-booking" id="agendar-estudio" aria-labelledby="title-agendar-estudio">
           <div class="container booking-grid">
             <div class="booking-copy">
-              <p class="eyebrow eyebrow--muted">Orçamento e agendamento</p>
-              <h2 id="title-agendar-estudio">Envie seu pedido pelo WhatsApp</h2>
-              <p>As partes selecionadas no carro entram automaticamente. Horário oficial e valores: a confirmar.</p>
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>07 / Orçamento</p>
+              <h2 class="chapter-title" id="title-agendar-estudio">Envie seu pedido</h2>
+              <p class="chapter-lead">O porte e as partes selecionadas no carro entram automaticamente. Horário oficial e valores: a confirmar.</p>
             </div>
-            <form class="booking-form" id="form-estudio" data-business="estudio">
+            <form class="booking-form glass-panel" id="form-estudio" data-business="estudio">
               <div class="form-row">
                 <label>Modalidade
                   <select name="service" id="est-service">
@@ -1086,22 +1123,22 @@
               </div>
               <div class="msg-preview" id="est-preview" aria-live="polite"></div>
               <div class="booking-actions">
-                <a class="btn btn--primary" id="est-wa-send" href="https://wa.me/5591984179361" target="_blank" rel="noopener noreferrer">Abrir no WhatsApp →</a>
-                <button class="btn btn--outline btn--sm" type="button" data-copy-from="est-preview">Copiar mensagem</button>
+                <a class="btn btn--gold" id="est-wa-send" href="https://wa.me/5591984179361" target="_blank" rel="noopener noreferrer">Abrir no WhatsApp →</a>
+                <button class="btn btn--ghost-light btn--sm" type="button" data-copy-from="est-preview">Copiar mensagem</button>
               </div>
             </form>
           </div>
         </section>
 
-        <!-- 3.8 Google Maps -->
+        <!-- 3.8 Penúltima seção: Google Maps -->
         <section class="section map-section" aria-labelledby="title-map-estudio">
           <div class="container map-grid">
             <div class="map-info">
-              <p class="eyebrow eyebrow--muted">Localização</p>
-              <h2 id="title-map-estudio">Como chegar</h2>
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>Localização</p>
+              <h2 class="chapter-title" id="title-map-estudio">Como chegar</h2>
               <p class="info-block__value">Av. Cônego Jerônimo Pimentel, lote 29<br />Em frente à Interfit · Vila dos Cabanos, Barcarena/PA</p>
               <p class="status-note">Horário: a confirmar · +55 91 98417-9361</p>
-              <a class="btn btn--outline" href="https://www.google.com/maps/search/?api=1&query=Av.+C%C3%B4nego+Jer%C3%B4nimo+Pimentel,+lote+29,+Vila+dos+Cabanos,+Barcarena,+PA" target="_blank" rel="noopener noreferrer">Abrir rota no Google Maps →</a>
+              <a class="btn btn--ghost-light" href="https://www.google.com/maps/search/?api=1&query=Av.+C%C3%B4nego+Jer%C3%B4nimo+Pimentel,+lote+29,+Vila+dos+Cabanos,+Barcarena,+PA" target="_blank" rel="noopener noreferrer">Abrir rota no Google Maps →</a>
             </div>
             <div class="map-frame">
               <iframe title="Mapa — Garagem Estúdio Automotivo VL" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Av.%20C%C3%B4nego%20Jer%C3%B4nimo%20Pimentel,%20Vila%20dos%20Cabanos,%20Barcarena,%20PA&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
@@ -1109,7 +1146,7 @@
           </div>
         </section>
 
-        <!-- 3.9 Rodapé legal -->
+        <!-- 3.9 Última seção: Rodapé legal -->
         <footer class="page-footer">
           <div class="container page-footer__inner">
             <div class="footer-brand">
@@ -1124,83 +1161,142 @@
               <button class="footer-switch" type="button" data-goto="lanchonete"><span>Lanchonete →</span></button>
             </div>
           </div>
-          <div class="checker-strip checker-strip--subtle" aria-hidden="true"></div>
         </footer>
       </article>
 
       <!-- ============================================================
-           4. GARAGEM LANCHONETE VL
+           4. MUNDO LANCHONETE — CHAPA & SABOR NOTURNO (#16100D / #F2BE1A / #E86A2C)
            ============================================================ -->
       <article class="business-page business-page--lanchonete" id="panel-lanchonete" role="tabpanel" aria-labelledby="tab-lanchonete">
-        <!-- 4.1 Hero -->
-        <section class="section hero">
-          <div class="container hero__grid">
-            <div class="hero__copy">
-              <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Vila dos Cabanos · Barcarena, PA</p>
-              <h1 class="hero__title">Sabor enquanto<br />você espera.</h1>
-              <p class="hero__subtitle">Lanchonete integrada ao complexo Garagem VL — uma pausa gostosa enquanto corta o cabelo, cuida do carro ou passa na fisioterapia.</p>
-              <div class="hero__actions">
-                <button class="btn btn--primary btn--pending" type="button" aria-disabled="true" title="WhatsApp a confirmar">
-                  <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.66 15l-1.2 4.38 4.49-1.18A10 10 0 1 0 12 2Zm5.6 14.17c-.24.67-1.4 1.29-1.93 1.36-.49.07-1.11.1-1.79-.11-.41-.13-.94-.31-1.62-.6-2.85-1.23-4.7-4.1-4.84-4.29-.14-.19-1.16-1.54-1.16-2.94 0-1.4.73-2.08.99-2.37.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.15.31-.29.48-.15.17-.3.37-.43.5-.14.14-.29.29-.12.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.67.79 1.96.93.29.14.48.22.55.34.07.12.07.69-.17 1.36Z"/></svg>
-                  <span>Pedir no WhatsApp</span>
-                </button>
-                <button class="btn btn--outline btn--pending" type="button" aria-disabled="true" title="Instagram a confirmar">
-                  <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg>
-                  <span>Instagram</span>
-                </button>
+
+        <!-- 4.1 Hero Full-Bleed Imersivo -->
+        <section class="section story-hero">
+          <div class="story-art story-art--hero" data-parallax="0.16" aria-hidden="true">
+            <img src="public/assets/worlds/lanchonete-hero.jpg" alt="" width="1344" height="756" loading="lazy" decoding="async" />
+          </div>
+          <div class="story-scrim story-scrim--hero-espresso" aria-hidden="true"></div>
+          <div class="container story-hero__inner">
+            <div class="story-hero__copy">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>01 / Vila dos Cabanos · Barcarena, PA</p>
+              <h1 class="hero-monument">SABOR</h1>
+              <p class="hero-lead">Lanchonete artesanal no mesmo espaço em Vila dos Cabanos. Uma pausa quente e saborosa enquanto você espera.</p>
+              <div class="hero-actions">
+                <a class="btn btn--gold" href="#monte-seu-lanche">
+                  <span>Montar meu lanche</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <button class="btn btn--ghost-light btn--pending" type="button" aria-disabled="true" title="WhatsApp a confirmar">WhatsApp · a confirmar</button>
               </div>
-              <p class="pending-note">WhatsApp e Instagram a confirmar</p>
-              <dl class="quick-facts">
-                <div class="quick-facts__item"><dt>Horário</dt><dd>a confirmar</dd></div>
-                <div class="quick-facts__item"><dt>WhatsApp</dt><dd>a confirmar</dd></div>
-                <div class="quick-facts__item"><dt>Local</dt><dd>a confirmar</dd></div>
+              <dl class="hero-meta">
+                <div><dt>Horário</dt><dd>a confirmar</dd></div>
+                <div><dt>WhatsApp</dt><dd>a confirmar</dd></div>
+                <div><dt>Local</dt><dd>a confirmar</dd></div>
               </dl>
             </div>
-            <div class="hero__visual">
-              <div class="hero__crest-wrap">
-                <img src="public/assets/logo-lanchonete.png" alt="Logo Garagem Lanchonete VL" width="325" height="331" class="hero__crest" loading="lazy" decoding="async" />
+          </div>
+          <a class="scroll-cue" href="#cardapio-lanchonete" aria-label="Explorar capítulo 2">
+            <span>Explorar</span>
+            <span class="scroll-cue__bar" aria-hidden="true"></span>
+          </a>
+        </section>
+
+        <!-- 4.2 Capítulo 02 — Arte quente de brasa & lanternas à esquerda · Cardápio filtrável à direita -->
+        <section class="section story-chapter story-chapter--art-left" id="cardapio-lanchonete" aria-labelledby="title-servicos-lanchonete">
+          <div class="story-art story-art--vector-left" data-parallax="0.12" aria-hidden="true">
+            <svg viewBox="0 0 900 760" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="lanBg" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#221610"/>
+                  <stop offset="62%" stop-color="#16100D"/>
+                  <stop offset="100%" stop-color="#16100D"/>
+                </linearGradient>
+                <radialGradient id="lanGlow" cx="30%" cy="46%" r="44%">
+                  <stop offset="0%" stop-color="#F2BE1A" stop-opacity="0.48"/>
+                  <stop offset="48%" stop-color="#E86A2C" stop-opacity="0.22"/>
+                  <stop offset="100%" stop-color="#16100D" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="lanSteam" x1="0" y1="1" x2="0" y2="0">
+                  <stop offset="0%" stop-color="#F2BE1A" stop-opacity="0.45"/>
+                  <stop offset="60%" stop-color="#FFF2D6" stop-opacity="0.28"/>
+                  <stop offset="100%" stop-color="#16100D" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <rect width="900" height="760" fill="url(#lanBg)"/>
+              <circle cx="255" cy="360" r="320" fill="url(#lanGlow)"/>
+              <!-- Cordão de luzes noturno -->
+              <path d="M-20 95 Q210 190 470 70" fill="none" stroke="#F2BE1A" stroke-opacity="0.42" stroke-width="2"/>
+              <circle cx="90" cy="130" r="7" fill="#F2BE1A"/>
+              <circle cx="195" cy="144" r="8" fill="#FFE28A"/>
+              <circle cx="305" cy="132" r="7" fill="#F2BE1A"/>
+              <circle cx="405" cy="102" r="6" fill="#E86A2C"/>
+              <!-- Ondas aromáticas douradas subindo -->
+              <path d="M160 640 C120 490, 235 420, 185 260 C160 185, 220 120, 250 70" fill="none" stroke="url(#lanSteam)" stroke-width="22" stroke-linecap="round"/>
+              <path d="M275 650 C320 510, 230 430, 280 280 C305 205, 255 150, 235 110" fill="none" stroke="url(#lanSteam)" stroke-width="14" stroke-linecap="round"/>
+              <!-- Brasa quente na base -->
+              <ellipse cx="230" cy="640" rx="220" ry="62" fill="#E86A2C" fill-opacity="0.22"/>
+              <circle cx="150" cy="570" r="3.5" fill="#F2BE1A"/>
+              <circle cx="290" cy="510" r="4" fill="#FF984F"/>
+              <circle cx="210" cy="430" r="3" fill="#FFE28A"/>
+              <circle cx="330" cy="390" r="2.5" fill="#F2BE1A"/>
+            </svg>
+          </div>
+          <div class="story-scrim story-scrim--chapter-espresso" aria-hidden="true"></div>
+          <div class="container story-chapter__grid">
+            <div class="story-chapter__spacer" aria-hidden="true"></div>
+            <div class="story-chapter__content">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>02 / Feito na Hora</p>
+              <h2 class="chapter-title" id="title-servicos-lanchonete">Cardápio</h2>
+              <p class="chapter-lead">Filtre por categoria. Itens oficiais e valores: <em>a confirmar</em>.</p>
+
+              <div class="menu-filter-bar" id="menu-filter-bar" role="group" aria-label="Filtrar categorias do cardápio">
+                <button class="style-chip is-selected" type="button" data-menu-filter="todos" aria-pressed="true">Todos</button>
+                <button class="style-chip" type="button" data-menu-filter="salgados" aria-pressed="false">Salgados</button>
+                <button class="style-chip" type="button" data-menu-filter="sanduiches" aria-pressed="false">Sanduíches</button>
+                <button class="style-chip" type="button" data-menu-filter="bebidas" aria-pressed="false">Bebidas</button>
+                <button class="style-chip" type="button" data-menu-filter="adicionais" aria-pressed="false">Sobremesas &amp; Adicionais</button>
               </div>
-              <figure class="photo-placeholder photo-placeholder--hero">
-                <svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg>
-                <figcaption><strong>Foto real da lanchonete</strong><span>Substituir por foto do espaço</span></figcaption>
-              </figure>
+
+              <ul class="editorial-list menu-grid" id="menu-grid">
+                <li data-menu-cat="salgados">
+                  <span class="editorial-list__num">01</span>
+                  <div class="editorial-list__body"><strong>Salgados</strong><span>Opções frescas para acompanhar a espera.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+                <li data-menu-cat="sanduiches">
+                  <span class="editorial-list__num">02</span>
+                  <div class="editorial-list__body"><strong>Sanduíches</strong><span>Preparo na hora com sabores a definir.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+                <li data-menu-cat="bebidas">
+                  <span class="editorial-list__num">03</span>
+                  <div class="editorial-list__body"><strong>Bebidas Geladas</strong><span>Refrescos, sucos e bebidas do cardápio.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+                <li data-menu-cat="adicionais">
+                  <span class="editorial-list__num">04</span>
+                  <div class="editorial-list__body"><strong>Sobremesas &amp; Combos</strong><span>Opções doces e combinações da Garagem a confirmar.</span></div>
+                  <span class="pill-confirm">a confirmar</span>
+                </li>
+              </ul>
+
+              <a class="editorial-link" href="#monte-seu-lanche">— Montar seu lanche camada por camada</a>
             </div>
           </div>
-          <p class="swipe-hint" aria-hidden="true">← Deslize para o lado para voltar</p>
         </section>
 
-        <!-- 4.2 Cardápio -->
-        <section class="section services" aria-labelledby="title-servicos-lanchonete">
+        <!-- 4.3 Capítulo 03 — Palco Interativo: Monte seu Lanche -->
+        <section class="section story-stage story-stage--lanchonete" id="monte-seu-lanche" aria-labelledby="title-burger-lab">
+          <div class="stage-ambient stage-ambient--ember" aria-hidden="true"></div>
           <div class="container">
-            <div class="section-head"><h2 id="title-servicos-lanchonete">Cardápio</h2><span class="status-note">Itens e valores a confirmar</span></div>
-            <div class="menu-filter-bar" id="menu-filter-bar" role="group" aria-label="Filtrar categorias do cardápio">
-              <button class="style-chip is-selected" type="button" data-menu-filter="todos" aria-pressed="true">Todos</button>
-              <button class="style-chip" type="button" data-menu-filter="salgados" aria-pressed="false">Salgados</button>
-              <button class="style-chip" type="button" data-menu-filter="sanduiches" aria-pressed="false">Sanduíches</button>
-              <button class="style-chip" type="button" data-menu-filter="bebidas" aria-pressed="false">Bebidas</button>
-              <button class="style-chip" type="button" data-menu-filter="adicionais" aria-pressed="false">Sobremesas &amp; Adicionais</button>
-            </div>
-            <div class="services-grid services-grid--4 menu-grid" id="menu-grid">
-              <div class="service-item" data-menu-cat="salgados"><span class="service-item__num">01</span><h3>Salgados</h3><p>Opções frescas para acompanhar a espera.</p><span class="badge-confirm">a confirmar</span></div>
-              <div class="service-item" data-menu-cat="sanduiches"><span class="service-item__num">02</span><h3>Sanduíches</h3><p>Preparo na hora com sabores a definir.</p><span class="badge-confirm">a confirmar</span></div>
-              <div class="service-item" data-menu-cat="bebidas"><span class="service-item__num">03</span><h3>Bebidas Geladas</h3><p>Refrescos, sucos e bebidas do cardápio.</p><span class="badge-confirm">a confirmar</span></div>
-              <div class="service-item" data-menu-cat="adicionais"><span class="service-item__num">04</span><h3>Sobremesas &amp; Combos</h3><p>Opções doces e combinações da Garagem a confirmar.</p><span class="badge-confirm">a confirmar</span></div>
-            </div>
-          </div>
-        </section>
-
-        <!-- 4.3 Seção Interativa: Monte seu Lanche (pilha visual + pedido) -->
-        <section class="section interactive" id="monte-seu-lanche" aria-labelledby="title-burger-lab">
-          <div class="container">
-            <div class="section-head">
+            <div class="stage-head">
               <div>
-                <p class="eyebrow eyebrow--muted">Experiência interativa</p>
-                <h2 id="title-burger-lab">Monte seu Lanche</h2>
+                <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>03 / Experiência Interativa</p>
+                <h2 class="chapter-title" id="title-burger-lab">Monte seu Lanche</h2>
               </div>
               <span class="status-note">Ingredientes e preços ilustrativos — a confirmar</span>
             </div>
 
-            <div class="burger-lab">
+            <div class="burger-lab glass-panel">
               <div class="burger-stage">
                 <div class="burger-stack" id="burger-stack" aria-label="Pilha visual do lanche"></div>
                 <p class="micro-note">Demonstração visual — confirme disponibilidade real do cardápio.</p>
@@ -1230,16 +1326,16 @@
                 </div>
 
                 <div class="procedure-box">
-                  <span class="info-block__label">Resumo do pedido</span>
+                  <span class="control-label">Resumo do pedido</span>
                   <p id="burger-summary" class="burger-summary-text"></p>
                   <div class="package-summary">
                     <span>Camadas: <strong id="burger-count">6</strong></span>
-                    <span class="badge-confirm">Preço: a confirmar</span>
+                    <span class="pill-confirm">Preço: a confirmar</span>
                   </div>
                 </div>
 
-                <div class="hero__actions">
-                  <button class="btn btn--primary btn--pending" type="button" aria-disabled="true">Pedido via WhatsApp · a confirmar</button>
+                <div class="hero-actions">
+                  <button class="btn btn--gold btn--pending" type="button" aria-disabled="true">Pedido via WhatsApp · a confirmar</button>
                   <button class="btn-link" type="button" id="burger-reset">Restaurar clássico</button>
                 </div>
               </div>
@@ -1247,79 +1343,62 @@
           </div>
         </section>
 
-        <!-- 4.4 Sobre / Galeria -->
-        <section class="section gallery" aria-labelledby="title-galeria-lanchonete">
+        <!-- 4.4 Capítulo 04 — Como Pedir & Comodidades -->
+        <section class="section story-flow" aria-labelledby="title-pedir-passos">
           <div class="container">
-            <div class="section-head"><h2 id="title-galeria-lanchonete">Sobre &amp; Galeria</h2><span class="status-note">Espaço reservado para fotos reais</span></div>
-            <p class="about-text">Uma parada prática e saborosa integrada ao complexo Garagem VL em Vila dos Cabanos. Fotos reais dos lanches e bebidas serão adicionadas após confirmação.</p>
-            <div class="gallery-grid">
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Espaço da lanchonete</strong><span>Trocar por foto real</span></figcaption></figure>
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Salgados e lanches</strong><span>Trocar por foto real</span></figcaption></figure>
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Bebidas geladas</strong><span>Trocar por foto real</span></figcaption></figure>
-              <figure class="photo-placeholder photo-placeholder--card"><svg class="photo-placeholder__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 8a2 2 0 0 1 2-2h2l1.5-2h5L16 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z" /><circle cx="12" cy="13" r="3.5" /></svg><figcaption><strong>Combos reais</strong><span>Trocar por foto real</span></figcaption></figure>
-            </div>
-          </div>
-        </section>
-
-        <!-- 4.5 Combo -->
-        <section class="section cross-experience" aria-labelledby="cross-lanchonete-title">
-          <div class="container cross-experience__box">
-            <div class="cross-experience__copy">
-              <p class="eyebrow eyebrow--muted">Experiência completa · Garagem VL</p>
-              <h2 id="cross-lanchonete-title">Um complexo completo em Vila dos Cabanos.</h2>
-              <p>Faça uma pausa na lanchonete enquanto corta o cabelo ou aguarda o cuidado do seu carro.</p>
-              <span class="combo-pill">Combo · a confirmar</span>
-            </div>
-            <div class="cross-actions">
-              <button class="btn btn--outline" type="button" data-goto="estudio"><span aria-hidden="true">←</span><span>Estúdio</span></button>
-              <button class="btn btn--crimson" type="button" data-goto="barbearia"><span>Voltar para Barbearia</span><span aria-hidden="true">→</span></button>
-            </div>
-          </div>
-        </section>
-
-        <!-- 4.6 Depoimentos -->
-        <section class="section testimonials" aria-labelledby="title-dep-lanchonete">
-          <div class="container">
-            <div class="section-head"><h2 id="title-dep-lanchonete">Depoimentos</h2><span class="status-note">A confirmar — sem avaliações inventadas</span></div>
-            <div class="testimonials-grid">
-              <blockquote class="testimonial-card"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
-              <blockquote class="testimonial-card"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
-              <blockquote class="testimonial-card"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
-            </div>
-          </div>
-        </section>
-
-        <!-- 4.6b Como pedir & Comodidades -->
-        <section class="section process-section" aria-labelledby="title-pedir-passos">
-          <div class="container">
-            <div class="section-head">
+            <div class="stage-head">
               <div>
-                <p class="eyebrow eyebrow--muted">Praticidade no local</p>
-                <h2 id="title-pedir-passos">Como pedir</h2>
+                <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>04 / Praticidade no Local</p>
+                <h2 class="chapter-title" id="title-pedir-passos">Como pedir &amp; Comodidades</h2>
               </div>
-              <span class="status-note">Canais e tempo de preparo a confirmar</span>
+              <span class="status-note">Canais, modalidades e tempo de preparo: a confirmar</span>
             </div>
-            <ol class="steps-grid steps-grid--3">
-              <li class="step-card"><span class="step-card__num">01</span><h3>Escolha ou monte</h3><p>Explore as categorias ou teste seu lanche no montador visual acima.</p></li>
-              <li class="step-card"><span class="step-card__num">02</span><h3>Envie ou peça no balcão</h3><p>Copie o resumo do pedido enquanto o WhatsApp oficial é confirmado.</p></li>
-              <li class="step-card"><span class="step-card__num">03</span><h3>Consuma ou retire</h3><p>Aproveite durante a espera ou leve com você (modalidades a confirmar).</p></li>
+
+            <ol class="flow-steps flow-steps--3">
+              <li><span>01</span><h3>Escolha ou monte</h3><p>Explore o cardápio ou teste seu lanche camada por camada.</p></li>
+              <li><span>02</span><h3>Copie ou peça no balcão</h3><p>Prepare a mensagem abaixo enquanto o WhatsApp oficial é confirmado.</p></li>
+              <li><span>03</span><h3>Consuma ou retire</h3><p>Aproveite durante a espera ou leve com você (a confirmar).</p></li>
             </ol>
 
-            <div class="amenities-row amenities-row--spaced">
-              <div class="amenity-item"><strong>Consumo / Retirada</strong><span>No local e balcão · a confirmar</span></div>
-              <div class="amenity-item"><strong>Delivery</strong><span>Disponibilidade · a confirmar</span></div>
-              <div class="amenity-item"><strong>Formas de pagamento</strong><span>Pix, cartão e dinheiro · a confirmar</span></div>
-              <div class="amenity-item"><strong>Restrições alimentares</strong><span>Alergênicos e opções · a confirmar</span></div>
+            <div class="editorial-split">
+              <ul class="mini-roster">
+                <li><strong>Consumo / Retirada</strong><span>No local e balcão · a confirmar</span></li>
+                <li><strong>Delivery</strong><span>Disponibilidade e área · a confirmar</span></li>
+              </ul>
+              <ul class="mini-roster">
+                <li><strong>Formas de pagamento</strong><span>Pix, cartão e dinheiro · a confirmar</span></li>
+                <li><strong>Restrições alimentares</strong><span>Alergênicos e opções · a confirmar</span></li>
+              </ul>
             </div>
           </div>
         </section>
 
-        <!-- 4.6c FAQ Lanchonete -->
-        <section class="section faq-section" aria-labelledby="title-faq-lanchonete">
-          <div class="container">
-            <div class="section-head">
-              <h2 id="title-faq-lanchonete">Dúvidas frequentes</h2>
-              <span class="status-note">Políticas finais a confirmar</span>
+        <!-- 4.5 Navegação cruzada Garagem VL -->
+        <section class="section story-combo" aria-labelledby="cross-lanchonete-title">
+          <div class="container combo-banner">
+            <div class="combo-banner__copy">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>05 / Experiência Completa · Garagem VL</p>
+              <h2 class="chapter-title" id="cross-lanchonete-title">Um complexo completo em Vila dos Cabanos.</h2>
+              <p class="chapter-lead">Faça uma pausa na lanchonete enquanto corta o cabelo ou aguarda o cuidado do seu carro (combos a confirmar).</p>
+            </div>
+            <div class="combo-banner__actions">
+              <button class="btn btn--ghost-light" type="button" data-goto="estudio">← Estúdio</button>
+              <button class="btn btn--solid-light" type="button" data-goto="barbearia">Voltar para Barbearia →</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4.6 Depoimentos + FAQ Lanchonete -->
+        <section class="section story-faq" aria-labelledby="title-faq-lanchonete">
+          <div class="container faq-split">
+            <div class="faq-split__left">
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>06 / Dúvidas</p>
+              <h2 class="chapter-title" id="title-faq-lanchonete">Dúvidas frequentes</h2>
+              <p class="chapter-lead">Fotos oficiais dos pratos e avaliações reais de clientes serão inseridas após confirmação.</p>
+              <div class="quote-stack">
+                <blockquote class="glass-quote"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
+                <blockquote class="glass-quote"><p>“Espaço reservado para depoimento real de cliente.”</p><footer>— Cliente · a confirmar</footer></blockquote>
+              </div>
             </div>
             <div class="faq-list">
               <details class="faq-item">
@@ -1342,15 +1421,15 @@
           </div>
         </section>
 
-        <!-- 4.7 Fluxo de pedido (WhatsApp a confirmar) -->
-        <section class="section cta-band" id="pedir-lanchonete" aria-labelledby="title-pedir-lanchonete">
+        <!-- 4.7 Resumo do pedido (WhatsApp a confirmar) -->
+        <section class="section story-booking" id="pedir-lanchonete" aria-labelledby="title-pedir-lanchonete">
           <div class="container booking-grid">
             <div class="booking-copy">
-              <p class="eyebrow eyebrow--muted">Monte e envie</p>
-              <h2 id="title-pedir-lanchonete">Resumo do seu pedido</h2>
-              <p>O lanche montado acima aparece pronto na mensagem. WhatsApp oficial, preços e horário: a confirmar.</p>
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>07 / Monte e Envie</p>
+              <h2 class="chapter-title" id="title-pedir-lanchonete">Resumo do seu pedido</h2>
+              <p class="chapter-lead">O lanche montado acima aparece pronto na mensagem. WhatsApp oficial, preços e horário: a confirmar.</p>
             </div>
-            <form class="booking-form" id="form-lanchonete" data-business="lanchonete">
+            <form class="booking-form glass-panel" id="form-lanchonete" data-business="lanchonete">
               <div class="form-row">
                 <label>Seu nome (opcional)
                   <input type="text" name="name" id="lanch-name" placeholder="Ex.: Ana" autocomplete="name" />
@@ -1367,22 +1446,22 @@
               </label>
               <div class="msg-preview" id="lanch-preview" aria-live="polite"></div>
               <div class="booking-actions">
-                <button class="btn btn--primary btn--pending" type="button" aria-disabled="true">WhatsApp a confirmar</button>
-                <button class="btn btn--outline btn--sm" type="button" data-copy-from="lanch-preview">Copiar pedido</button>
+                <button class="btn btn--gold btn--pending" type="button" aria-disabled="true">WhatsApp a confirmar</button>
+                <button class="btn btn--ghost-light btn--sm" type="button" data-copy-from="lanch-preview">Copiar pedido</button>
               </div>
             </form>
           </div>
         </section>
 
-        <!-- 4.8 Google Maps -->
+        <!-- 4.8 Penúltima seção: Google Maps -->
         <section class="section map-section" aria-labelledby="title-map-lanchonete">
           <div class="container map-grid">
             <div class="map-info">
-              <p class="eyebrow eyebrow--muted">Localização</p>
-              <h2 id="title-map-lanchonete">Como chegar</h2>
+              <p class="chapter-tag"><span class="chapter-tag__line" aria-hidden="true"></span>Localização</p>
+              <h2 class="chapter-title" id="title-map-lanchonete">Como chegar</h2>
               <p class="info-block__value">Vila dos Cabanos, Barcarena/PA<br />Local / referência: a confirmar</p>
               <p class="status-note">Mapa geral do bairro enquanto o ponto exato é confirmado.</p>
-              <a class="btn btn--outline" href="https://www.google.com/maps/search/?api=1&query=Vila+dos+Cabanos,+Barcarena,+PA" target="_blank" rel="noopener noreferrer">Abrir mapa do bairro →</a>
+              <a class="btn btn--ghost-light" href="https://www.google.com/maps/search/?api=1&query=Vila+dos+Cabanos,+Barcarena,+PA" target="_blank" rel="noopener noreferrer">Abrir mapa do bairro →</a>
             </div>
             <div class="map-frame">
               <iframe title="Mapa — Vila dos Cabanos (Lanchonete)" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Vila%20dos%20Cabanos,%20Barcarena,%20PA&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
@@ -1390,7 +1469,7 @@
           </div>
         </section>
 
-        <!-- 4.9 Rodapé legal -->
+        <!-- 4.9 Última seção: Rodapé legal -->
         <footer class="page-footer">
           <div class="container page-footer__inner">
             <div class="footer-brand">
@@ -1402,17 +1481,16 @@
               <button class="footer-legal-btn" type="button" data-legal="cookies">Cookies</button>
               <button class="footer-legal-btn" type="button" data-legal="termos">Termos de Uso</button>
               <button class="footer-legal-btn" type="button" data-legal="lgpd">LGPD</button>
-              <button class="footer-switch footer-switch--crimson" type="button" data-goto="barbearia"><span>Barbearia →</span></button>
+              <button class="footer-switch" type="button" data-goto="barbearia"><span>Barbearia →</span></button>
             </div>
           </div>
-          <div class="checker-strip checker-strip--subtle" aria-hidden="true"></div>
         </footer>
       </article>
 
     </div>
   </main>
 
-  <!-- Modal legal nativo (<dialog>) para Privacidade, Cookies, Termos de Uso e LGPD -->
+  <!-- Modal legal nativo (<dialog>) -->
   <dialog class="legal-modal" id="legal-modal" aria-labelledby="legal-modal-title">
     <div class="legal-modal__head">
       <h2 id="legal-modal-title">Informação legal</h2>
@@ -1421,11 +1499,11 @@
     <div class="legal-modal__body" id="legal-modal-body"></div>
     <div class="legal-modal__foot">
       <span class="status-note">Razão social / CNPJ: a confirmar</span>
-      <button class="btn btn--outline btn--sm" type="button" id="legal-modal-ok">Fechar</button>
+      <button class="btn btn--modal-close" type="button" id="legal-modal-ok">Fechar</button>
     </div>
   </dialog>
 
-  <!-- Banner de Cookies discreto e funcional -->
+  <!-- Banner de Cookies -->
   <aside class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Preferências de cookies" hidden>
     <div class="cookie-banner__inner">
       <p>
@@ -1433,13 +1511,12 @@
         <button class="btn-link" type="button" data-legal="cookies">Ver política de cookies</button>.
       </p>
       <div class="cookie-banner__actions">
-        <button class="btn btn--outline btn--sm" type="button" id="cookie-essential">Apenas essenciais</button>
-        <button class="btn btn--dark btn--sm" type="button" id="cookie-accept">Aceitar</button>
+        <button class="btn btn--ghost-light btn--sm" type="button" id="cookie-essential">Apenas essenciais</button>
+        <button class="btn btn--gold btn--sm" type="button" id="cookie-accept">Aceitar</button>
       </div>
     </div>
   </aside>
 
-  <!-- Toast de feedback (cópia de mensagem / acessibilidade) -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="script.js" defer></script>

@@ -1,46 +1,47 @@
 // =====================================================================
-// GARAGEM VL — 4 negócios completos + combo + agendamentos + SEO/a11y
+// GARAGEM VL v2 — 4 Mundos Imersivos Contínuos + Paralaxe + Interações
 // Ordem: Barbearia · Fisioterapia · Estúdio · Lanchonete
 // =====================================================================
 
 const PAGES = ['barbearia', 'fisioterapia', 'estudio', 'lanchonete'];
 const PAGE_META = {
   barbearia: {
-    title: 'Garagem Barbearia VL — Vila dos Cabanos',
+    title: 'Garagem Barbearia VL — Estilo & Ritual',
     desc: 'Barbearia para todos os estilos em Vila dos Cabanos, Barcarena/PA. Seg a Sáb, 09h às 21h.',
-    theme: '#F7F5F0',
-    hint: { label: 'Fisioterapia', arrow: '→', target: 'fisioterapia', reverse: false },
+    theme: '#100E17',
+    cta: { label: 'Agendar', anchor: '#agendar-barbearia' },
   },
   fisioterapia: {
     title: 'Elislayny Santos — Fisioterapeuta',
     desc: 'Consultório de fisioterapia de Elislayny Santos em Vila dos Cabanos, Barcarena/PA. Agendamento e valores a confirmar.',
     theme: '#FFECE6',
-    hint: { label: 'Estúdio', arrow: '→', target: 'estudio', reverse: false },
+    cta: { label: 'Avaliação', anchor: '#agendar-fisioterapia' },
   },
   estudio: {
-    title: 'Garagem Estúdio Automotivo VL — Vila dos Cabanos',
+    title: 'Garagem Estúdio Automotivo VL — Brilho & Estética',
     desc: 'Lava-jato e estética automotiva na Av. Cônego Jerônimo Pimentel, lote 29, em frente à Interfit.',
-    theme: '#F7F5F0',
-    hint: { label: 'Lanchonete', arrow: '→', target: 'lanchonete', reverse: false },
+    theme: '#0B0D13',
+    cta: { label: 'Orçamento', anchor: '#agendar-estudio' },
   },
   lanchonete: {
-    title: 'Garagem Lanchonete VL — Vila dos Cabanos',
+    title: 'Garagem Lanchonete VL — Sabor Artesanal',
     desc: 'Lanchonete em Vila dos Cabanos, Barcarena/PA. Cardápio, horário e WhatsApp a confirmar.',
-    theme: '#F7F5F0',
-    hint: { label: 'Estúdio', arrow: '←', target: 'estudio', reverse: true },
+    theme: '#16100D',
+    cta: { label: 'Cardápio', anchor: '#cardapio-lanchonete' },
   },
 };
 
 const body = document.body;
+const header = document.getElementById('site-header');
 const track = document.getElementById('carousel-track');
 const viewport = document.getElementById('topo');
 const tabs = [...document.querySelectorAll('.switcher__tab')];
-const hintBtn = document.getElementById('header-switch-hint');
-const hintLabel = document.getElementById('header-hint-label');
-const hintArrow = document.getElementById('header-hint-arrow');
+const headerCta = document.getElementById('header-action-cta');
+const headerCtaLabel = document.getElementById('header-cta-label');
 const metaDesc = document.querySelector('meta[name="description"]');
 const metaTheme = document.getElementById('meta-theme-color');
 const toastEl = document.getElementById('toast');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let toastTimer = null;
 
 function showToast(message) {
@@ -81,17 +82,15 @@ function setActivePage(page, { scrollTop = false, updateHash = true } = {}) {
     document.title = meta.title;
     if (metaDesc) metaDesc.setAttribute('content', meta.desc);
     if (metaTheme) metaTheme.setAttribute('content', meta.theme);
-    if (hintBtn && hintLabel && hintArrow) {
-      hintLabel.textContent = meta.hint.label;
-      hintArrow.textContent = meta.hint.arrow;
-      hintBtn.dataset.targetHint = meta.hint.target;
-      hintBtn.style.flexDirection = meta.hint.reverse ? 'row-reverse' : 'row';
-      hintBtn.setAttribute('aria-label', `Ir para ${meta.hint.label}`);
+    if (headerCta && headerCtaLabel) {
+      headerCtaLabel.textContent = meta.cta.label;
+      headerCta.dataset.scrollAnchor = meta.cta.anchor;
     }
   }
 
   syncHeight(next);
   revealVisibleSections(next);
+  updateParallax();
   if (updateHash && location.hash !== `#${next}`) history.replaceState(null, '', `#${next}`);
   if (scrollTop) window.scrollTo({ top: 0, behavior: 'smooth' });
 }
@@ -115,12 +114,45 @@ tabs.forEach((tab, index) => {
 document.querySelectorAll('[data-goto]').forEach((btn) => {
   btn.addEventListener('click', () => setActivePage(btn.dataset.goto, { scrollTop: true }));
 });
-if (hintBtn) hintBtn.addEventListener('click', () => setActivePage(hintBtn.dataset.targetHint || 'fisioterapia', { scrollTop: true }));
+headerCta?.addEventListener('click', () => {
+  const sel = headerCta.dataset.scrollAnchor;
+  if (sel) document.querySelector(sel)?.scrollIntoView({ behavior: 'smooth' });
+});
 document.querySelectorAll('[data-scroll-top]').forEach((el) => {
   el.addEventListener('click', (e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
 });
 
-// Combo shortcut buttons: prefill service and scroll to booking form
+// =====================================================================
+// PARALAXE SUAVE & HEADER GLASS AO ROLAR (respeitando reduced-motion)
+// =====================================================================
+let parallaxTicking = false;
+function updateParallax() {
+  parallaxTicking = false;
+  if (header) header.classList.toggle('is-scrolled', window.scrollY > 36);
+  if (reduceMotion.matches) return;
+  const active = body.getAttribute('data-active') || 'barbearia';
+  const panel = document.getElementById(`panel-${active}`);
+  if (!panel) return;
+  const vh = window.innerHeight || 800;
+  panel.querySelectorAll('[data-parallax]').forEach((el) => {
+    const parent = el.parentElement;
+    if (!parent) return;
+    const rect = parent.getBoundingClientRect();
+    if (rect.bottom < -200 || rect.top > vh + 200) return;
+    const factor = parseFloat(el.dataset.parallax || '0.14');
+    const centerOffset = rect.top + rect.height * 0.5 - vh * 0.5;
+    const shift = Math.max(-72, Math.min(72, -centerOffset * factor));
+    el.style.transform = `translate3d(0, ${shift.toFixed(1)}px, 0)`;
+  });
+}
+window.addEventListener('scroll', () => {
+  if (!parallaxTicking) {
+    parallaxTicking = true;
+    requestAnimationFrame(updateParallax);
+  }
+}, { passive: true });
+
+// Combo shortcuts
 document.querySelectorAll('[data-select-combo]').forEach((btn) => {
   btn.addEventListener('click', () => {
     const biz = btn.dataset.selectCombo;
@@ -152,7 +184,7 @@ document.querySelectorAll('[data-copy-from]').forEach((btn) => {
   });
 });
 
-// Remove loading shimmer when images finish loading
+// Shimmer cleanup
 document.querySelectorAll('img.is-loading').forEach((img) => {
   const done = () => img.classList.remove('is-loading');
   if (img.complete) done();
@@ -162,16 +194,16 @@ document.querySelectorAll('img.is-loading').forEach((img) => {
   }
 });
 
-// Scroll reveal suave (respeitando prefers-reduced-motion)
-if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+// Scroll reveal suave
+if (!reduceMotion.matches && 'IntersectionObserver' in window) {
   const obs = new IntersectionObserver(
     (entries) => entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('is-revealed'); obs.unobserve(en.target); } }),
-    { threshold: 0.08 }
+    { threshold: 0.06 }
   );
-  document.querySelectorAll('.section:not(.hero)').forEach((sec) => { sec.classList.add('reveal'); obs.observe(sec); });
+  document.querySelectorAll('.section:not(.story-hero)').forEach((sec) => { sec.classList.add('reveal'); obs.observe(sec); });
 }
 
-// Swipe horizontal mobile (seguro para rolagem vertical)
+// Swipe horizontal mobile
 if (viewport && track) {
   let sx = 0, sy = 0, cx = 0, axis = null, dragging = false;
   viewport.addEventListener('touchstart', (e) => {
@@ -212,12 +244,12 @@ if (viewport && track) {
 // INTERATIVA 1 — Barbearia: Teste de Corte 100% local
 // =====================================================================
 const HAIR_STYLES = {
-  fade: { label: 'Fade Clássico', svg: '<path d="M40 120 C42 42, 198 42, 200 120 C192 92, 178 72, 120 72 C62 72, 48 92, 40 120 Z" fill="#1f1f22"/><path d="M42 118 L52 150 C54 134, 60 112, 62 96 Z M198 118 L188 150 C186 134, 180 112, 178 96 Z" fill="#3a3a40" opacity="0.7"/>' },
-  social: { label: 'Social', svg: '<path d="M36 128 C34 40, 206 38, 204 128 C184 92, 152 82, 108 88 C68 94, 48 112, 36 128 Z" fill="#23201e"/><path d="M62 84 C98 66, 156 64, 184 82" stroke="#47413c" stroke-width="5" fill="none" stroke-linecap="round"/>' },
-  undercut: { label: 'Undercut', svg: '<path d="M52 106 C48 24, 198 20, 192 102 C164 78, 86 80, 52 106 Z" fill="#18181a"/><path d="M54 96 C96 58, 154 58, 188 86" stroke="#3c3c42" stroke-width="6" fill="none" stroke-linecap="round"/>' },
-  pompadour: { label: 'Pompadour', svg: '<path d="M42 116 C32 18, 176 -6, 202 88 C196 104, 186 108, 176 92 C142 64, 82 70, 56 104 Z" fill="#1b1918"/><path d="M66 56 C112 24, 162 28, 184 62" stroke="#49433e" stroke-width="6" fill="none" stroke-linecap="round"/>' },
-  buzz: { label: 'Buzz Cut', svg: '<path d="M42 126 C44 52, 196 52, 198 126 C188 94, 164 78, 120 78 C76 78, 52 94, 42 126 Z" fill="#2b2b2f" opacity="0.62"/>' },
-  barba: { label: 'Barba Alinhada', svg: '<path d="M46 154 C46 218, 82 240, 120 240 C158 240, 194 218, 194 154 L176 154 C172 198, 152 214, 120 214 C88 214, 68 198, 64 154 Z" fill="#1e1c1a"/><path d="M88 184 C104 176, 136 176, 152 184 C140 192, 100 192, 88 184 Z" fill="#1e1c1a"/>' },
+  fade: { label: 'Fade Clássico', svg: '<path d="M40 120 C42 42, 198 42, 200 120 C192 92, 178 72, 120 72 C62 72, 48 92, 40 120 Z" fill="#121017"/><path d="M42 118 L52 150 C54 134, 60 112, 62 96 Z M198 118 L188 150 C186 134, 180 112, 178 96 Z" fill="#3a3548" opacity="0.78"/>' },
+  social: { label: 'Social', svg: '<path d="M36 128 C34 40, 206 38, 204 128 C184 92, 152 82, 108 88 C68 94, 48 112, 36 128 Z" fill="#19161f"/><path d="M62 84 C98 66, 156 64, 184 82" stroke="#534a5e" stroke-width="5" fill="none" stroke-linecap="round"/>' },
+  undercut: { label: 'Undercut', svg: '<path d="M52 106 C48 24, 198 20, 192 102 C164 78, 86 80, 52 106 Z" fill="#121017"/><path d="M54 96 C96 58, 154 58, 188 86" stroke="#474154" stroke-width="6" fill="none" stroke-linecap="round"/>' },
+  pompadour: { label: 'Pompadour', svg: '<path d="M42 116 C32 18, 176 -6, 202 88 C196 104, 186 108, 176 92 C142 64, 82 70, 56 104 Z" fill="#14111a"/><path d="M66 56 C112 24, 162 28, 184 62" stroke="#5b5163" stroke-width="6" fill="none" stroke-linecap="round"/>' },
+  buzz: { label: 'Buzz Cut', svg: '<path d="M42 126 C44 52, 196 52, 198 126 C188 94, 164 78, 120 78 C76 78, 52 94, 42 126 Z" fill="#2c2838" opacity="0.72"/>' },
+  barba: { label: 'Barba Alinhada', svg: '<path d="M46 154 C46 218, 82 240, 120 240 C158 240, 194 218, 194 154 L176 154 C172 198, 152 214, 120 214 C88 214, 68 198, 64 154 Z" fill="#14111a"/><path d="M88 184 C104 176, 136 176, 152 184 C140 192, 100 192, 88 184 Z" fill="#14111a"/>' },
 };
 
 const overlayWrap = document.getElementById('haircut-overlay-wrap');
@@ -319,7 +351,7 @@ document.querySelectorAll('.hotspot--fisio').forEach((btn) => {
 });
 
 // =====================================================================
-// INTERATIVA 3 — Estúdio: Carro clicável + pacote + antes/depois
+// INTERATIVA 3 — Estúdio: Carro clicável + Porte + Antes/Depois
 // =====================================================================
 const CAR_PARTS = {
   pintura: 'Pintura e capô — Enceramento / revitalização (a confirmar)',
@@ -362,10 +394,7 @@ function renderCarPackage() {
   syncHeight('estudio');
 }
 document.querySelectorAll('#vehicle-size-chips .style-chip').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    selectedVehicleSize = btn.dataset.size || 'Hatch';
-    renderCarPackage();
-  });
+  btn.addEventListener('click', () => { selectedVehicleSize = btn.dataset.size || 'Hatch'; renderCarPackage(); });
 });
 document.querySelectorAll('.hotspot--car').forEach((btn) => {
   btn.addEventListener('click', () => {
@@ -385,7 +414,7 @@ carCompare?.addEventListener('input', () => {
 });
 
 // =====================================================================
-// INTERATIVA 4 — Lanchonete: Monte seu Lanche
+// INTERATIVA 4 — Lanchonete: Cardápio filtrável + Monte seu Lanche
 // =====================================================================
 const ING_LABELS = { carne: 'Hambúrguer', queijo: 'Queijo', bacon: 'Bacon', alface: 'Alface', tomate: 'Tomate', cebola: 'Cebola', molho: 'Molho especial' };
 const BUN_LABELS = { brioche: 'Pão Brioche', gergelim: 'Pão com Gergelim', australiano: 'Pão Australiano' };
@@ -431,8 +460,23 @@ document.getElementById('burger-reset')?.addEventListener('click', () => {
   selectedBun = 'brioche'; selectedIngs = new Set(['carne', 'queijo', 'alface', 'tomate', 'molho']); renderBurger();
 });
 
+document.querySelectorAll('#menu-filter-bar [data-menu-filter]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const filter = btn.dataset.menuFilter || 'todos';
+    document.querySelectorAll('#menu-filter-bar [data-menu-filter]').forEach((b) => {
+      const sel = b === btn;
+      b.classList.toggle('is-selected', sel);
+      b.setAttribute('aria-pressed', String(sel));
+    });
+    document.querySelectorAll('#menu-grid [data-menu-cat]').forEach((item) => {
+      item.hidden = filter !== 'todos' && item.dataset.menuCat !== filter;
+    });
+    syncHeight('lanchonete');
+  });
+});
+
 // =====================================================================
-// FLUXOS DE AGENDAMENTO / PEDIDO (sem inventar preço, horário ou número)
+// FLUXOS DE AGENDAMENTO / PEDIDO
 // =====================================================================
 const fmtDate = (v) => (v ? v.split('-').reverse().join('/') : 'a confirmar');
 
@@ -494,7 +538,7 @@ renderBurger();
 const LEGAL_CONTENT = {
   privacidade: {
     title: 'Política de Privacidade',
-    html: '<p>Esta prévia local não coleta dados pessoais em servidores próprios. No Teste de Corte da Barbearia, a foto selecionada é processada exclusivamente na memória do navegador e não sai do aparelho.</p><p>Ao clicar em links externos (WhatsApp, Instagram ou Google Maps), aplicam-se as políticas das respectivas plataformas. Razão social, CNPJ e canal de privacidade: <strong>a confirmar</strong>.</p>',
+    html: '<p>Esta versão não coleta dados pessoais em servidores próprios. No Teste de Corte da Barbearia, a foto selecionada é processada exclusivamente na memória do navegador e não sai do aparelho.</p><p>Ao clicar em links externos (WhatsApp, Instagram ou Google Maps), aplicam-se as políticas das respectivas plataformas. Razão social, CNPJ e canal de privacidade: <strong>a confirmar</strong>.</p>',
   },
   cookies: {
     title: 'Política de Cookies',
@@ -502,11 +546,11 @@ const LEGAL_CONTENT = {
   },
   termos: {
     title: 'Termos de Uso',
-    html: '<p>Este site é uma prévia local. Valores, horários, cardápio, especialidades e condições de combo marcados como <strong>“a confirmar”</strong> dependem de validação final antes da publicação.</p><p>Simulações visuais (Teste de Corte, Mapa Corporal, Montador de Pacote e Monte seu Lanche) são demonstrativas. Razão social / CNPJ: <strong>a confirmar</strong>.</p>',
+    html: '<p>Valores, horários não confirmados, cardápio, especialidades e condições de combo marcados como <strong>“a confirmar”</strong> dependem de validação final.</p><p>Simulações visuais (Teste de Corte, Mapa Corporal, Montador de Pacote e Monte seu Lanche) são demonstrativas. Razão social / CNPJ: <strong>a confirmar</strong>.</p>',
   },
   lgpd: {
     title: 'LGPD — Lei Geral de Proteção de Dados',
-    html: '<p>Em conformidade com a Lei nº 13.709/2018 (LGPD), nenhum dado sensível é armazenado nesta página. A interação no mapa corporal da Fisioterapia ocorre somente na sessão local do navegador.</p><p>Antes da publicação oficial, serão informados razão social, CNPJ e canal do titular de dados (<strong>a confirmar</strong>).</p>',
+    html: '<p>Em conformidade com a Lei nº 13.709/2018 (LGPD), nenhum dado sensível é armazenado nesta página. A interação no mapa corporal da Fisioterapia ocorre somente na sessão local do navegador.</p><p>Razão social, CNPJ e canal do titular de dados: <strong>a confirmar</strong>.</p>',
   },
 };
 const legalModal = document.getElementById('legal-modal');
@@ -533,30 +577,12 @@ const saveCookie = (val) => { try { localStorage.setItem('gvl_cookie_pref', val)
 document.getElementById('cookie-essential')?.addEventListener('click', () => saveCookie('essential'));
 document.getElementById('cookie-accept')?.addEventListener('click', () => saveCookie('accepted'));
 
-// Filtro por categoria do cardápio (Lanchonete)
-document.querySelectorAll('#menu-filter-bar [data-menu-filter]').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    const filter = btn.dataset.menuFilter || 'todos';
-    document.querySelectorAll('#menu-filter-bar [data-menu-filter]').forEach((b) => {
-      const sel = b === btn;
-      b.classList.toggle('is-selected', sel);
-      b.setAttribute('aria-pressed', String(sel));
-    });
-    document.querySelectorAll('#menu-grid [data-menu-cat]').forEach((item) => {
-      item.hidden = filter !== 'todos' && item.dataset.menuCat !== filter;
-    });
-    syncHeight('lanchonete');
-  });
-});
-
-// Recalcula altura do carrossel ao abrir/fechar qualquer item de FAQ (<details>)
+// Recalcula altura do carrossel ao abrir/fechar qualquer FAQ (<details>)
 document.addEventListener('toggle', (e) => {
-  if (e.target && e.target.matches && e.target.matches('.faq-item')) {
-    syncHeight();
-  }
+  if (e.target && e.target.matches && e.target.matches('.faq-item')) syncHeight();
 }, true);
 
-window.addEventListener('resize', () => syncHeight());
+window.addEventListener('resize', () => { syncHeight(); updateParallax(); });
 window.addEventListener('hashchange', () => { const h = location.hash.replace('#', ''); if (PAGES.includes(h)) setActivePage(h, { updateHash: false }); });
 const initHash = location.hash.replace('#', '');
 setActivePage(PAGES.includes(initHash) ? initHash : 'barbearia', { updateHash: false });
