@@ -1,0 +1,8 @@
+# Backups e artefatos locais de reconstrução (não publicados)
+backup-*/
+mockups/
+reconstruction/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log

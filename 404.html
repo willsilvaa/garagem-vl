@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página não encontrada — Garagem VL</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/png" sizes="32x32" href="public/assets/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="public/assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .not-found {
+      min-height: calc(100svh - 5px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      gap: 20px;
+    }
+    .not-found__logo { width: 120px; height: auto; }
+    .not-found__code {
+      font-family: var(--font-display);
+      font-size: clamp(56px, 12vw, 96px);
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.04em;
+      color: var(--red);
+    }
+    .not-found__title {
+      font-family: var(--font-display);
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 700;
+    }
+    .not-found__desc { max-width: 460px; color: var(--ink-muted); font-size: 15px; }
+    .not-found__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="checker-strip" aria-hidden="true"></div>
+  <main class="not-found">
+    <img src="public/assets/logo-barbearia.png" alt="Logo Garagem VL" width="575" height="568" class="not-found__logo" />
+    <p class="not-found__code" aria-hidden="true">404</p>
+    <h1 class="not-found__title">Página não encontrada</h1>
+    <p class="not-found__desc">O endereço que você acessou não existe ou mudou. Escolha um dos quatro serviços abaixo para continuar navegando:</p>
+    <div class="not-found__actions">
+      <a class="btn btn--crimson" href="index.html#barbearia">Barbearia</a>
+      <a class="btn btn--outline" href="index.html#fisioterapia">Fisioterapia</a>
+      <a class="btn btn--dark" href="index.html#estudio">Estúdio Automotivo</a>
+      <a class="btn btn--outline" href="index.html#lanchonete">Lanchonete</a>
+    </div>
+  </main>
+</body>
+</html>
